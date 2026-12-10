@@ -1,0 +1,30 @@
+{
+  "customers": 2395,
+  "features": 10,
+  "n_segments": 6,
+  "chosen_k": 6,
+  "silhouette": 0.39178520224760494,
+  "davies_bouldin": 0.9896724110094951,
+  "stability": 0.9946885329061331,
+  "stability_p10": 0.9909267824235516,
+  "ari": 0.9285888807912207,
+  "pca_variance": 0.6480403756929559,
+  "seed": 7,
+  "source": "synthetic retail base (generated)",
+  "largest_segment": "Loyal regulars",
+  "largest_share": 22.839,
+  "top_revenue_segment": "Champions",
+  "top_revenue_share": 45.979,
+  "avg_monetary": 1240.0433582463465,
+  "audit": {
+    "rows_in": 2416,
+    "duplicate_rows": 16,
+    "invalid_rows": 5,
+    "imputed_values": 47,
+    "aov_clipped": 48,
+    "orders_clipped": 19,
+    "monetary_clipped": 48,
+    "rows_out": 2395
+  },
+  "generated_at": "2026-11-26"
+}

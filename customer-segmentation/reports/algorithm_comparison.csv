@@ -1,0 +1,5 @@
+algorithm,clusters,noise_pct,silhouette,davies_bouldin,calinski_harabasz,ari
+K-Means,6,0.0,0.3918,0.9897,1171.5793,0.9286
+Gaussian mixture,6,0.0,0.3364,1.7873,767.6552,0.6829
+Ward hierarchical,6,0.0,0.3742,0.9995,1098.8186,0.8946
+DBSCAN,4,12.1503,0.3968,0.86,1069.998,0.4879

@@ -1,0 +1,2401 @@
+customer_id,archetype
+C00001,At-risk high value
+C00002,Loyal regulars
+C00003,New & promising
+C00004,Hibernating
+C00005,Hibernating
+C00006,Loyal regulars
+C00007,Hibernating
+C00008,At-risk high value
+C00009,New & promising
+C00010,At-risk high value
+C00011,Loyal regulars
+C00012,Loyal regulars
+C00013,Loyal regulars
+C00014,Hibernating
+C00015,Hibernating
+C00016,New & promising
+C00017,At-risk high value
+C00018,Loyal regulars
+C00019,At-risk high value
+C00020,Loyal regulars
+C00021,Hibernating
+C00022,Hibernating
+C00023,Champions
+C00024,Loyal regulars
+C00025,Hibernating
+C00026,Hibernating
+C00027,At-risk high value
+C00028,Loyal regulars
+C00029,At-risk high value
+C00030,Champions
+C00031,At-risk high value
+C00032,Loyal regulars
+C00033,At-risk high value
+C00034,At-risk high value
+C00035,Hibernating
+C00036,Discount seekers
+C00037,Loyal regulars
+C00038,Discount seekers
+C00039,Hibernating
+C00040,New & promising
+C00041,Hibernating
+C00042,Champions
+C00043,Hibernating
+C00044,Champions
+C00045,Hibernating
+C00046,New & promising
+C00047,Discount seekers
+C00048,New & promising
+C00049,New & promising
+C00050,Hibernating
+C00051,Hibernating
+C00052,Loyal regulars
+C00053,At-risk high value
+C00054,Loyal regulars
+C00055,At-risk high value
+C00056,Hibernating
+C00057,Loyal regulars
+C00058,Discount seekers
+C00059,Discount seekers
+C00060,New & promising
+C00061,Champions
+C00062,Loyal regulars
+C00063,At-risk high value
+C00064,Discount seekers
+C00065,New & promising
+C00066,New & promising
+C00067,Champions
+C00068,Champions
+C00069,At-risk high value
+C00070,Loyal regulars
+C00071,Loyal regulars
+C00072,Hibernating
+C00073,Hibernating
+C00074,New & promising
+C00075,Champions
+C00076,At-risk high value
+C00077,Hibernating
+C00078,New & promising
+C00079,Loyal regulars
+C00080,New & promising
+C00081,Champions
+C00082,Hibernating
+C00083,Discount seekers
+C00084,Hibernating
+C00085,At-risk high value
+C00086,Hibernating
+C00087,Hibernating
+C00088,Loyal regulars
+C00089,Loyal regulars
+C00090,Discount seekers
+C00091,Loyal regulars
+C00092,Discount seekers
+C00093,Champions
+C00094,Loyal regulars
+C00095,Champions
+C00096,At-risk high value
+C00097,Loyal regulars
+C00098,At-risk high value
+C00099,Discount seekers
+C00100,At-risk high value
+C00101,New & promising
+C00102,Hibernating
+C00103,Hibernating
+C00104,Hibernating
+C00105,Loyal regulars
+C00106,Champions
+C00107,At-risk high value
+C00108,Hibernating
+C00109,Discount seekers
+C00110,Loyal regulars
+C00111,At-risk high value
+C00112,Loyal regulars
+C00113,Hibernating
+C00114,New & promising
+C00115,Loyal regulars
+C00116,Loyal regulars
+C00117,Champions
+C00118,Discount seekers
+C00119,Hibernating
+C00120,New & promising
+C00121,New & promising
+C00122,Champions
+C00123,Loyal regulars
+C00124,Hibernating
+C00125,Loyal regulars
+C00126,Hibernating
+C00127,At-risk high value
+C00128,Hibernating
+C00129,Hibernating
+C00130,Loyal regulars
+C00131,Hibernating
+C00132,New & promising
+C00133,Hibernating
+C00134,New & promising
+C00135,Hibernating
+C00136,Hibernating
+C00137,Loyal regulars
+C00138,Hibernating
+C00139,Discount seekers
+C00140,Loyal regulars
+C00141,Hibernating
+C00142,Loyal regulars
+C00143,Hibernating
+C00144,Loyal regulars
+C00145,Discount seekers
+C00146,Hibernating
+C00147,Hibernating
+C00148,Hibernating
+C00149,Loyal regulars
+C00150,Loyal regulars
+C00151,Champions
+C00152,Champions
+C00153,Loyal regulars
+C00154,Hibernating
+C00155,Discount seekers
+C00156,Champions
+C00157,At-risk high value
+C00158,New & promising
+C00159,At-risk high value
+C00160,Loyal regulars
+C00161,Loyal regulars
+C00162,Champions
+C00163,Discount seekers
+C00164,Loyal regulars
+C00165,At-risk high value
+C00166,At-risk high value
+C00167,Loyal regulars
+C00168,Loyal regulars
+C00169,Loyal regulars
+C00170,Hibernating
+C00171,Champions
+C00172,Hibernating
+C00173,Loyal regulars
+C00174,Loyal regulars
+C00175,At-risk high value
+C00176,Hibernating
+C00177,Discount seekers
+C00178,Champions
+C00179,Loyal regulars
+C00180,Hibernating
+C00181,Hibernating
+C00182,At-risk high value
+C00183,Hibernating
+C00184,Discount seekers
+C00185,Hibernating
+C00186,Loyal regulars
+C00187,Discount seekers
+C00188,Loyal regulars
+C00189,Champions
+C00190,Hibernating
+C00191,Champions
+C00192,New & promising
+C00193,Champions
+C00194,Champions
+C00195,Loyal regulars
+C00196,At-risk high value
+C00197,At-risk high value
+C00198,Loyal regulars
+C00199,At-risk high value
+C00200,Loyal regulars
+C00201,Hibernating
+C00202,Champions
+C00203,Discount seekers
+C00204,At-risk high value
+C00205,New & promising
+C00206,At-risk high value
+C00207,Hibernating
+C00208,Champions
+C00209,Champions
+C00210,Loyal regulars
+C00211,New & promising
+C00212,Loyal regulars
+C00213,Champions
+C00214,Discount seekers
+C00215,Champions
+C00216,Loyal regulars
+C00217,Hibernating
+C00218,Discount seekers
+C00219,Discount seekers
+C00220,Hibernating
+C00221,At-risk high value
+C00222,Champions
+C00223,Discount seekers
+C00224,Loyal regulars
+C00225,New & promising
+C00226,Discount seekers
+C00227,At-risk high value
+C00228,Loyal regulars
+C00229,Champions
+C00230,Champions
+C00231,At-risk high value
+C00232,At-risk high value
+C00233,Hibernating
+C00234,Champions
+C00235,Hibernating
+C00236,New & promising
+C00237,At-risk high value
+C00238,Discount seekers
+C00239,New & promising
+C00240,Discount seekers
+C00241,Discount seekers
+C00242,Hibernating
+C00243,Loyal regulars
+C00244,At-risk high value
+C00245,Hibernating
+C00246,Loyal regulars
+C00247,Champions
+C00248,At-risk high value
+C00249,Hibernating
+C00250,Hibernating
+C00251,Discount seekers
+C00252,New & promising
+C00253,At-risk high value
+C00254,At-risk high value
+C00255,Discount seekers
+C00256,Hibernating
+C00257,Loyal regulars
+C00258,Hibernating
+C00259,At-risk high value
+C00260,Discount seekers
+C00261,Loyal regulars
+C00262,New & promising
+C00263,At-risk high value
+C00264,Discount seekers
+C00265,Discount seekers
+C00266,New & promising
+C00267,At-risk high value
+C00268,New & promising
+C00269,Hibernating
+C00270,Discount seekers
+C00271,Discount seekers
+C00272,Champions
+C00273,Hibernating
+C00274,Hibernating
+C00275,Champions
+C00276,Hibernating
+C00277,New & promising
+C00278,New & promising
+C00279,New & promising
+C00280,New & promising
+C00281,At-risk high value
+C00282,New & promising
+C00283,At-risk high value
+C00284,Champions
+C00285,New & promising
+C00286,New & promising
+C00287,Hibernating
+C00288,Hibernating
+C00289,Discount seekers
+C00290,Loyal regulars
+C00291,At-risk high value
+C00292,Discount seekers
+C00293,Hibernating
+C00294,Champions
+C00295,Loyal regulars
+C00296,Hibernating
+C00297,New & promising
+C00298,At-risk high value
+C00299,New & promising
+C00300,Hibernating
+C00301,At-risk high value
+C00302,Loyal regulars
+C00303,Hibernating
+C00304,At-risk high value
+C00305,Hibernating
+C00306,At-risk high value
+C00307,New & promising
+C00308,Hibernating
+C00309,Loyal regulars
+C00310,At-risk high value
+C00311,New & promising
+C00312,Loyal regulars
+C00313,At-risk high value
+C00314,At-risk high value
+C00315,Loyal regulars
+C00316,Discount seekers
+C00317,Hibernating
+C00318,At-risk high value
+C00319,New & promising
+C00320,At-risk high value
+C00321,Champions
+C00322,At-risk high value
+C00323,Loyal regulars
+C00324,Champions
+C00325,At-risk high value
+C00326,At-risk high value
+C00327,Loyal regulars
+C00328,New & promising
+C00329,Hibernating
+C00330,Hibernating
+C00331,Hibernating
+C00332,At-risk high value
+C00333,Hibernating
+C00334,Loyal regulars
+C00335,Loyal regulars
+C00336,Hibernating
+C00337,Hibernating
+C00338,Loyal regulars
+C00339,Loyal regulars
+C00340,Loyal regulars
+C00341,Champions
+C00342,New & promising
+C00343,Hibernating
+C00344,Loyal regulars
+C00345,Champions
+C00346,At-risk high value
+C00347,Loyal regulars
+C00348,Hibernating
+C00349,Loyal regulars
+C00350,At-risk high value
+C00351,Loyal regulars
+C00352,Loyal regulars
+C00353,Loyal regulars
+C00354,New & promising
+C00355,Hibernating
+C00356,Loyal regulars
+C00357,Hibernating
+C00358,Discount seekers
+C00359,Champions
+C00360,New & promising
+C00361,Discount seekers
+C00362,Champions
+C00363,Champions
+C00364,Discount seekers
+C00365,Champions
+C00366,At-risk high value
+C00367,Loyal regulars
+C00368,At-risk high value
+C00369,Loyal regulars
+C00370,Loyal regulars
+C00371,Hibernating
+C00372,Discount seekers
+C00373,At-risk high value
+C00374,New & promising
+C00375,At-risk high value
+C00376,New & promising
+C00377,Champions
+C00378,Loyal regulars
+C00379,Loyal regulars
+C00380,At-risk high value
+C00381,Champions
+C00382,New & promising
+C00383,At-risk high value
+C00384,Discount seekers
+C00385,Hibernating
+C00386,Loyal regulars
+C00387,At-risk high value
+C00388,Hibernating
+C00389,At-risk high value
+C00390,Discount seekers
+C00391,Discount seekers
+C00392,Discount seekers
+C00393,At-risk high value
+C00394,Hibernating
+C00395,Champions
+C00396,At-risk high value
+C00397,Hibernating
+C00398,Discount seekers
+C00399,Champions
+C00400,Champions
+C00401,Loyal regulars
+C00402,New & promising
+C00403,Champions
+C00404,Loyal regulars
+C00405,Hibernating
+C00406,Discount seekers
+C00407,At-risk high value
+C00408,Hibernating
+C00409,At-risk high value
+C00410,Loyal regulars
+C00411,Loyal regulars
+C00412,Hibernating
+C00413,Hibernating
+C00414,Discount seekers
+C00415,At-risk high value
+C00416,New & promising
+C00417,Discount seekers
+C00418,Discount seekers
+C00419,New & promising
+C00420,Loyal regulars
+C00421,At-risk high value
+C00422,New & promising
+C00423,New & promising
+C00424,Loyal regulars
+C00425,Discount seekers
+C00426,Discount seekers
+C00427,Hibernating
+C00428,Loyal regulars
+C00429,At-risk high value
+C00430,New & promising
+C00431,Loyal regulars
+C00432,Hibernating
+C00433,Champions
+C00434,Loyal regulars
+C00435,At-risk high value
+C00436,New & promising
+C00437,Hibernating
+C00438,Champions
+C00439,Hibernating
+C00440,Hibernating
+C00441,New & promising
+C00442,Discount seekers
+C00443,Loyal regulars
+C00444,New & promising
+C00445,Loyal regulars
+C00446,Hibernating
+C00447,Champions
+C00448,Loyal regulars
+C00449,Loyal regulars
+C00450,Hibernating
+C00451,Loyal regulars
+C00452,Hibernating
+C00453,Hibernating
+C00454,Loyal regulars
+C00455,Loyal regulars
+C00456,Discount seekers
+C00457,Loyal regulars
+C00458,Discount seekers
+C00459,Loyal regulars
+C00460,At-risk high value
+C00461,New & promising
+C00462,At-risk high value
+C00463,New & promising
+C00464,Loyal regulars
+C00465,Loyal regulars
+C00466,Hibernating
+C00467,New & promising
+C00468,New & promising
+C00469,Discount seekers
+C00470,Loyal regulars
+C00471,Loyal regulars
+C00472,Loyal regulars
+C00473,Loyal regulars
+C00474,Loyal regulars
+C00475,Champions
+C00476,At-risk high value
+C00477,Hibernating
+C00478,Discount seekers
+C00479,At-risk high value
+C00480,Champions
+C00481,Champions
+C00482,New & promising
+C00483,Loyal regulars
+C00484,Hibernating
+C00485,Discount seekers
+C00486,New & promising
+C00487,Discount seekers
+C00488,Loyal regulars
+C00489,Loyal regulars
+C00490,New & promising
+C00491,Loyal regulars
+C00492,At-risk high value
+C00493,Champions
+C00494,Hibernating
+C00495,New & promising
+C00496,New & promising
+C00497,At-risk high value
+C00498,New & promising
+C00499,New & promising
+C00500,Loyal regulars
+C00501,At-risk high value
+C00502,Hibernating
+C00503,Champions
+C00504,Loyal regulars
+C00505,New & promising
+C00506,Loyal regulars
+C00507,Discount seekers
+C00508,Discount seekers
+C00509,Discount seekers
+C00510,New & promising
+C00511,Hibernating
+C00512,Hibernating
+C00513,Loyal regulars
+C00514,Loyal regulars
+C00515,Loyal regulars
+C00516,At-risk high value
+C00517,Discount seekers
+C00518,Loyal regulars
+C00519,Discount seekers
+C00520,At-risk high value
+C00521,New & promising
+C00522,Champions
+C00523,Champions
+C00524,Hibernating
+C00525,New & promising
+C00526,Hibernating
+C00527,New & promising
+C00528,Hibernating
+C00529,Loyal regulars
+C00530,Champions
+C00531,Champions
+C00532,Loyal regulars
+C00533,Loyal regulars
+C00534,Discount seekers
+C00535,At-risk high value
+C00536,Champions
+C00537,At-risk high value
+C00538,At-risk high value
+C00539,Hibernating
+C00540,Hibernating
+C00541,Hibernating
+C00542,New & promising
+C00543,Loyal regulars
+C00544,Loyal regulars
+C00545,Loyal regulars
+C00546,New & promising
+C00547,Loyal regulars
+C00548,Loyal regulars
+C00549,Champions
+C00550,Loyal regulars
+C00551,Hibernating
+C00552,At-risk high value
+C00553,Loyal regulars
+C00554,Discount seekers
+C00555,Loyal regulars
+C00556,Champions
+C00557,Hibernating
+C00558,Discount seekers
+C00559,Hibernating
+C00560,Loyal regulars
+C00561,Hibernating
+C00562,At-risk high value
+C00563,Champions
+C00564,At-risk high value
+C00565,Hibernating
+C00566,Loyal regulars
+C00567,Hibernating
+C00568,At-risk high value
+C00569,New & promising
+C00570,Loyal regulars
+C00571,Hibernating
+C00572,Loyal regulars
+C00573,Hibernating
+C00574,Loyal regulars
+C00575,Discount seekers
+C00576,Hibernating
+C00577,New & promising
+C00578,Loyal regulars
+C00579,Loyal regulars
+C00580,Hibernating
+C00581,Hibernating
+C00582,Loyal regulars
+C00583,Hibernating
+C00584,Discount seekers
+C00585,Hibernating
+C00586,New & promising
+C00587,New & promising
+C00588,Champions
+C00589,At-risk high value
+C00590,At-risk high value
+C00591,Champions
+C00592,Hibernating
+C00593,Hibernating
+C00594,New & promising
+C00595,Champions
+C00596,Loyal regulars
+C00597,New & promising
+C00598,New & promising
+C00599,Loyal regulars
+C00600,Loyal regulars
+C00601,New & promising
+C00602,Hibernating
+C00603,Hibernating
+C00604,At-risk high value
+C00605,New & promising
+C00606,At-risk high value
+C00607,Loyal regulars
+C00608,New & promising
+C00609,At-risk high value
+C00610,At-risk high value
+C00611,New & promising
+C00612,Loyal regulars
+C00613,At-risk high value
+C00614,Hibernating
+C00615,Discount seekers
+C00616,Discount seekers
+C00617,New & promising
+C00618,Loyal regulars
+C00619,Champions
+C00620,At-risk high value
+C00621,Discount seekers
+C00622,Discount seekers
+C00623,Loyal regulars
+C00624,Champions
+C00625,Loyal regulars
+C00626,At-risk high value
+C00627,Hibernating
+C00628,At-risk high value
+C00629,Loyal regulars
+C00630,New & promising
+C00631,At-risk high value
+C00632,At-risk high value
+C00633,New & promising
+C00634,New & promising
+C00635,New & promising
+C00636,Discount seekers
+C00637,Discount seekers
+C00638,Discount seekers
+C00639,New & promising
+C00640,At-risk high value
+C00641,Discount seekers
+C00642,Discount seekers
+C00643,Loyal regulars
+C00644,Loyal regulars
+C00645,At-risk high value
+C00646,New & promising
+C00647,Champions
+C00648,New & promising
+C00649,At-risk high value
+C00650,At-risk high value
+C00651,At-risk high value
+C00652,New & promising
+C00653,Discount seekers
+C00654,Discount seekers
+C00655,Loyal regulars
+C00656,At-risk high value
+C00657,Loyal regulars
+C00658,Champions
+C00659,New & promising
+C00660,Champions
+C00661,Discount seekers
+C00662,At-risk high value
+C00663,Hibernating
+C00664,At-risk high value
+C00665,Loyal regulars
+C00666,Loyal regulars
+C00667,Champions
+C00668,Hibernating
+C00669,Loyal regulars
+C00670,Loyal regulars
+C00671,Hibernating
+C00672,New & promising
+C00673,Loyal regulars
+C00674,Hibernating
+C00675,New & promising
+C00676,Hibernating
+C00677,Loyal regulars
+C00678,Loyal regulars
+C00679,Loyal regulars
+C00680,Champions
+C00681,Discount seekers
+C00682,Hibernating
+C00683,Hibernating
+C00684,At-risk high value
+C00685,Hibernating
+C00686,At-risk high value
+C00687,New & promising
+C00688,Hibernating
+C00689,Hibernating
+C00690,Discount seekers
+C00691,Discount seekers
+C00692,Loyal regulars
+C00693,Hibernating
+C00694,At-risk high value
+C00695,Champions
+C00696,At-risk high value
+C00697,New & promising
+C00698,Loyal regulars
+C00699,New & promising
+C00700,New & promising
+C00701,Hibernating
+C00702,New & promising
+C00703,Champions
+C00704,At-risk high value
+C00705,Loyal regulars
+C00706,At-risk high value
+C00707,Loyal regulars
+C00708,New & promising
+C00709,Hibernating
+C00710,Champions
+C00711,Hibernating
+C00712,Loyal regulars
+C00713,New & promising
+C00714,New & promising
+C00715,New & promising
+C00716,Champions
+C00717,Hibernating
+C00718,New & promising
+C00719,At-risk high value
+C00720,Loyal regulars
+C00721,At-risk high value
+C00722,Hibernating
+C00723,Hibernating
+C00724,Hibernating
+C00725,New & promising
+C00726,Champions
+C00727,Hibernating
+C00728,Hibernating
+C00729,At-risk high value
+C00730,Hibernating
+C00731,New & promising
+C00732,At-risk high value
+C00733,Champions
+C00734,At-risk high value
+C00735,New & promising
+C00736,Loyal regulars
+C00737,Loyal regulars
+C00738,Discount seekers
+C00739,Discount seekers
+C00740,Loyal regulars
+C00741,Hibernating
+C00742,At-risk high value
+C00743,Hibernating
+C00744,At-risk high value
+C00745,Hibernating
+C00746,Loyal regulars
+C00747,Loyal regulars
+C00748,Champions
+C00749,Discount seekers
+C00750,At-risk high value
+C00751,Discount seekers
+C00752,At-risk high value
+C00753,At-risk high value
+C00754,Hibernating
+C00755,Loyal regulars
+C00756,At-risk high value
+C00757,Loyal regulars
+C00758,New & promising
+C00759,Hibernating
+C00760,Loyal regulars
+C00761,At-risk high value
+C00762,Discount seekers
+C00763,At-risk high value
+C00764,Champions
+C00765,Hibernating
+C00766,Loyal regulars
+C00767,Loyal regulars
+C00768,Loyal regulars
+C00769,At-risk high value
+C00770,Loyal regulars
+C00771,Hibernating
+C00772,At-risk high value
+C00773,Loyal regulars
+C00774,New & promising
+C00775,At-risk high value
+C00776,New & promising
+C00777,Champions
+C00778,Hibernating
+C00779,Discount seekers
+C00780,Discount seekers
+C00781,Loyal regulars
+C00782,At-risk high value
+C00783,New & promising
+C00784,Loyal regulars
+C00785,At-risk high value
+C00786,Loyal regulars
+C00787,Champions
+C00788,Loyal regulars
+C00789,Hibernating
+C00790,Loyal regulars
+C00791,New & promising
+C00792,At-risk high value
+C00793,New & promising
+C00794,Discount seekers
+C00795,Loyal regulars
+C00796,Loyal regulars
+C00797,At-risk high value
+C00798,Hibernating
+C00799,Hibernating
+C00800,Champions
+C00801,New & promising
+C00802,At-risk high value
+C00803,Champions
+C00804,New & promising
+C00805,Loyal regulars
+C00806,At-risk high value
+C00807,Loyal regulars
+C00808,At-risk high value
+C00809,New & promising
+C00810,Champions
+C00811,Hibernating
+C00812,Hibernating
+C00813,Champions
+C00814,Champions
+C00815,Champions
+C00816,Loyal regulars
+C00817,Hibernating
+C00818,Champions
+C00819,Champions
+C00820,Loyal regulars
+C00821,New & promising
+C00822,Loyal regulars
+C00823,Champions
+C00824,New & promising
+C00825,Loyal regulars
+C00826,Hibernating
+C00827,Loyal regulars
+C00828,Hibernating
+C00829,Hibernating
+C00830,Champions
+C00831,New & promising
+C00832,Loyal regulars
+C00833,Hibernating
+C00834,Hibernating
+C00835,Discount seekers
+C00836,Loyal regulars
+C00837,At-risk high value
+C00838,Hibernating
+C00839,At-risk high value
+C00840,Discount seekers
+C00841,At-risk high value
+C00842,Discount seekers
+C00843,Loyal regulars
+C00844,Loyal regulars
+C00845,Hibernating
+C00846,Champions
+C00847,Loyal regulars
+C00848,Loyal regulars
+C00849,Loyal regulars
+C00850,Hibernating
+C00851,Loyal regulars
+C00852,Hibernating
+C00853,Discount seekers
+C00854,Champions
+C00855,Loyal regulars
+C00856,New & promising
+C00857,At-risk high value
+C00858,Hibernating
+C00859,New & promising
+C00860,Hibernating
+C00861,Loyal regulars
+C00862,Discount seekers
+C00863,Loyal regulars
+C00864,Hibernating
+C00865,New & promising
+C00866,New & promising
+C00867,Champions
+C00868,Discount seekers
+C00869,Champions
+C00870,Champions
+C00871,New & promising
+C00872,At-risk high value
+C00873,Hibernating
+C00874,Hibernating
+C00875,Hibernating
+C00876,Discount seekers
+C00877,At-risk high value
+C00878,Loyal regulars
+C00879,Hibernating
+C00880,Champions
+C00881,At-risk high value
+C00882,New & promising
+C00883,Loyal regulars
+C00884,Loyal regulars
+C00885,Loyal regulars
+C00886,Loyal regulars
+C00887,Hibernating
+C00888,Discount seekers
+C00889,Loyal regulars
+C00890,Hibernating
+C00891,Discount seekers
+C00892,At-risk high value
+C00893,Champions
+C00894,Loyal regulars
+C00895,Discount seekers
+C00896,Hibernating
+C00897,Discount seekers
+C00898,New & promising
+C00899,Loyal regulars
+C00900,Hibernating
+C00901,At-risk high value
+C00902,Hibernating
+C00903,At-risk high value
+C00904,New & promising
+C00905,New & promising
+C00906,Discount seekers
+C00907,Loyal regulars
+C00908,Discount seekers
+C00909,Hibernating
+C00910,Loyal regulars
+C00911,New & promising
+C00912,Loyal regulars
+C00913,New & promising
+C00914,New & promising
+C00915,Hibernating
+C00916,Champions
+C00917,Champions
+C00918,Discount seekers
+C00919,Hibernating
+C00920,New & promising
+C00921,At-risk high value
+C00922,New & promising
+C00923,Champions
+C00924,Discount seekers
+C00925,Loyal regulars
+C00926,Loyal regulars
+C00927,At-risk high value
+C00928,At-risk high value
+C00929,Discount seekers
+C00930,Loyal regulars
+C00931,Champions
+C00932,Hibernating
+C00933,Loyal regulars
+C00934,At-risk high value
+C00935,Loyal regulars
+C00936,Hibernating
+C00937,Loyal regulars
+C00938,Loyal regulars
+C00939,Hibernating
+C00940,Hibernating
+C00941,Discount seekers
+C00942,Loyal regulars
+C00943,Loyal regulars
+C00944,Hibernating
+C00945,Loyal regulars
+C00946,At-risk high value
+C00947,At-risk high value
+C00948,Hibernating
+C00949,At-risk high value
+C00950,Champions
+C00951,Loyal regulars
+C00952,Hibernating
+C00953,At-risk high value
+C00954,Champions
+C00955,Loyal regulars
+C00956,At-risk high value
+C00957,Discount seekers
+C00958,At-risk high value
+C00959,New & promising
+C00960,At-risk high value
+C00961,Champions
+C00962,Hibernating
+C00963,Champions
+C00964,Discount seekers
+C00965,New & promising
+C00966,At-risk high value
+C00967,New & promising
+C00968,New & promising
+C00969,Hibernating
+C00970,Discount seekers
+C00971,Loyal regulars
+C00972,Champions
+C00973,Hibernating
+C00974,Discount seekers
+C00975,Loyal regulars
+C00976,Hibernating
+C00977,New & promising
+C00978,Discount seekers
+C00979,Loyal regulars
+C00980,Discount seekers
+C00981,At-risk high value
+C00982,At-risk high value
+C00983,New & promising
+C00984,Hibernating
+C00985,At-risk high value
+C00986,New & promising
+C00987,Loyal regulars
+C00988,Loyal regulars
+C00989,At-risk high value
+C00990,New & promising
+C00991,Champions
+C00992,At-risk high value
+C00993,At-risk high value
+C00994,Champions
+C00995,Champions
+C00996,New & promising
+C00997,Loyal regulars
+C00998,At-risk high value
+C00999,Hibernating
+C01000,Hibernating
+C01001,New & promising
+C01002,At-risk high value
+C01003,At-risk high value
+C01004,Discount seekers
+C01005,New & promising
+C01006,Loyal regulars
+C01007,Hibernating
+C01008,Hibernating
+C01009,Discount seekers
+C01010,Champions
+C01011,Discount seekers
+C01012,Loyal regulars
+C01013,New & promising
+C01014,Loyal regulars
+C01015,Hibernating
+C01016,Hibernating
+C01017,Champions
+C01018,Champions
+C01019,Hibernating
+C01020,Hibernating
+C01021,Discount seekers
+C01022,Hibernating
+C01023,New & promising
+C01024,Champions
+C01025,At-risk high value
+C01026,New & promising
+C01027,Loyal regulars
+C01028,Loyal regulars
+C01029,Loyal regulars
+C01030,Hibernating
+C01031,Discount seekers
+C01032,Hibernating
+C01033,Discount seekers
+C01034,At-risk high value
+C01035,Hibernating
+C01036,New & promising
+C01037,New & promising
+C01038,Hibernating
+C01039,Champions
+C01040,At-risk high value
+C01041,New & promising
+C01042,Champions
+C01043,Hibernating
+C01044,Loyal regulars
+C01045,New & promising
+C01046,Loyal regulars
+C01047,Discount seekers
+C01048,Champions
+C01049,Discount seekers
+C01050,Champions
+C01051,Loyal regulars
+C01052,New & promising
+C01053,At-risk high value
+C01054,Loyal regulars
+C01055,Hibernating
+C01056,Champions
+C01057,Discount seekers
+C01058,Hibernating
+C01059,New & promising
+C01060,New & promising
+C01061,Discount seekers
+C01062,At-risk high value
+C01063,At-risk high value
+C01064,Hibernating
+C01065,Discount seekers
+C01066,Loyal regulars
+C01067,At-risk high value
+C01068,Champions
+C01069,Loyal regulars
+C01070,New & promising
+C01071,At-risk high value
+C01072,Hibernating
+C01073,Loyal regulars
+C01074,Champions
+C01075,Loyal regulars
+C01076,Loyal regulars
+C01077,Loyal regulars
+C01078,New & promising
+C01079,Discount seekers
+C01080,Champions
+C01081,New & promising
+C01082,Hibernating
+C01083,At-risk high value
+C01084,Champions
+C01085,Loyal regulars
+C01086,At-risk high value
+C01087,Champions
+C01088,Discount seekers
+C01089,At-risk high value
+C01090,Loyal regulars
+C01091,At-risk high value
+C01092,At-risk high value
+C01093,Hibernating
+C01094,Loyal regulars
+C01095,Discount seekers
+C01096,New & promising
+C01097,Hibernating
+C01098,At-risk high value
+C01099,Discount seekers
+C01100,New & promising
+C01101,Loyal regulars
+C01102,New & promising
+C01103,Hibernating
+C01104,Hibernating
+C01105,Hibernating
+C01106,Hibernating
+C01107,Hibernating
+C01108,Loyal regulars
+C01109,New & promising
+C01110,Discount seekers
+C01111,Loyal regulars
+C01112,Loyal regulars
+C01113,Loyal regulars
+C01114,Hibernating
+C01115,New & promising
+C01116,At-risk high value
+C01117,Hibernating
+C01118,At-risk high value
+C01119,Champions
+C01120,Discount seekers
+C01121,Champions
+C01122,Hibernating
+C01123,Hibernating
+C01124,At-risk high value
+C01125,Loyal regulars
+C01126,At-risk high value
+C01127,Loyal regulars
+C01128,Champions
+C01129,At-risk high value
+C01130,Champions
+C01131,Hibernating
+C01132,New & promising
+C01133,New & promising
+C01134,New & promising
+C01135,Hibernating
+C01136,Loyal regulars
+C01137,Loyal regulars
+C01138,Discount seekers
+C01139,New & promising
+C01140,Discount seekers
+C01141,Loyal regulars
+C01142,Discount seekers
+C01143,Discount seekers
+C01144,Loyal regulars
+C01145,Loyal regulars
+C01146,Hibernating
+C01147,Champions
+C01148,Loyal regulars
+C01149,At-risk high value
+C01150,Hibernating
+C01151,Hibernating
+C01152,At-risk high value
+C01153,New & promising
+C01154,Hibernating
+C01155,Discount seekers
+C01156,Loyal regulars
+C01157,At-risk high value
+C01158,New & promising
+C01159,New & promising
+C01160,Hibernating
+C01161,At-risk high value
+C01162,Loyal regulars
+C01163,At-risk high value
+C01164,Loyal regulars
+C01165,New & promising
+C01166,Hibernating
+C01167,At-risk high value
+C01168,Loyal regulars
+C01169,Hibernating
+C01170,Loyal regulars
+C01171,Champions
+C01172,Loyal regulars
+C01173,Champions
+C01174,At-risk high value
+C01175,Champions
+C01176,Loyal regulars
+C01177,Champions
+C01178,Discount seekers
+C01179,Loyal regulars
+C01180,Hibernating
+C01181,Hibernating
+C01182,New & promising
+C01183,Champions
+C01184,Champions
+C01185,Hibernating
+C01186,At-risk high value
+C01187,New & promising
+C01188,Loyal regulars
+C01189,Hibernating
+C01190,New & promising
+C01191,Discount seekers
+C01192,Hibernating
+C01193,Hibernating
+C01194,Hibernating
+C01195,New & promising
+C01196,At-risk high value
+C01197,New & promising
+C01198,Hibernating
+C01199,At-risk high value
+C01200,New & promising
+C01201,Champions
+C01202,Champions
+C01203,At-risk high value
+C01204,Hibernating
+C01205,Discount seekers
+C01206,Champions
+C01207,Hibernating
+C01208,Hibernating
+C01209,New & promising
+C01210,Hibernating
+C01211,New & promising
+C01212,Hibernating
+C01213,Champions
+C01214,New & promising
+C01215,Hibernating
+C01216,Discount seekers
+C01217,New & promising
+C01218,Hibernating
+C01219,At-risk high value
+C01220,Loyal regulars
+C01221,New & promising
+C01222,New & promising
+C01223,Champions
+C01224,At-risk high value
+C01225,Loyal regulars
+C01226,Loyal regulars
+C01227,New & promising
+C01228,At-risk high value
+C01229,Loyal regulars
+C01230,New & promising
+C01231,Hibernating
+C01232,New & promising
+C01233,Loyal regulars
+C01234,At-risk high value
+C01235,Discount seekers
+C01236,Champions
+C01237,Discount seekers
+C01238,New & promising
+C01239,At-risk high value
+C01240,Hibernating
+C01241,New & promising
+C01242,At-risk high value
+C01243,Champions
+C01244,Loyal regulars
+C01245,At-risk high value
+C01246,New & promising
+C01247,Loyal regulars
+C01248,Hibernating
+C01249,Loyal regulars
+C01250,Hibernating
+C01251,Champions
+C01252,Loyal regulars
+C01253,Champions
+C01254,At-risk high value
+C01255,New & promising
+C01256,Champions
+C01257,Hibernating
+C01258,Champions
+C01259,Hibernating
+C01260,New & promising
+C01261,Discount seekers
+C01262,At-risk high value
+C01263,Champions
+C01264,At-risk high value
+C01265,Discount seekers
+C01266,At-risk high value
+C01267,Discount seekers
+C01268,New & promising
+C01269,Discount seekers
+C01270,At-risk high value
+C01271,At-risk high value
+C01272,Discount seekers
+C01273,Champions
+C01274,Hibernating
+C01275,New & promising
+C01276,Champions
+C01277,Loyal regulars
+C01278,New & promising
+C01279,New & promising
+C01280,Champions
+C01281,Loyal regulars
+C01282,At-risk high value
+C01283,Champions
+C01284,Hibernating
+C01285,Loyal regulars
+C01286,New & promising
+C01287,Loyal regulars
+C01288,Hibernating
+C01289,Loyal regulars
+C01290,At-risk high value
+C01291,At-risk high value
+C01292,At-risk high value
+C01293,Discount seekers
+C01294,Hibernating
+C01295,New & promising
+C01296,Hibernating
+C01297,At-risk high value
+C01298,At-risk high value
+C01299,Hibernating
+C01300,Champions
+C01301,Discount seekers
+C01302,Hibernating
+C01303,Discount seekers
+C01304,Hibernating
+C01305,Discount seekers
+C01306,At-risk high value
+C01307,Discount seekers
+C01308,At-risk high value
+C01309,Champions
+C01310,New & promising
+C01311,Discount seekers
+C01312,At-risk high value
+C01313,New & promising
+C01314,Loyal regulars
+C01315,Hibernating
+C01316,Hibernating
+C01317,Hibernating
+C01318,New & promising
+C01319,New & promising
+C01320,Hibernating
+C01321,Hibernating
+C01322,Hibernating
+C01323,At-risk high value
+C01324,Champions
+C01325,Hibernating
+C01326,New & promising
+C01327,Loyal regulars
+C01328,Loyal regulars
+C01329,Loyal regulars
+C01330,Loyal regulars
+C01331,Discount seekers
+C01332,Loyal regulars
+C01333,Loyal regulars
+C01334,Hibernating
+C01335,Loyal regulars
+C01336,At-risk high value
+C01337,Champions
+C01338,At-risk high value
+C01339,New & promising
+C01340,Loyal regulars
+C01341,Hibernating
+C01342,Champions
+C01343,Loyal regulars
+C01344,At-risk high value
+C01345,New & promising
+C01346,Loyal regulars
+C01347,At-risk high value
+C01348,New & promising
+C01349,New & promising
+C01350,Loyal regulars
+C01351,At-risk high value
+C01352,Discount seekers
+C01353,Discount seekers
+C01354,Loyal regulars
+C01355,New & promising
+C01356,Loyal regulars
+C01357,Discount seekers
+C01358,Discount seekers
+C01359,Loyal regulars
+C01360,Loyal regulars
+C01361,At-risk high value
+C01362,Hibernating
+C01363,New & promising
+C01364,Loyal regulars
+C01365,Discount seekers
+C01366,Champions
+C01367,Hibernating
+C01368,Loyal regulars
+C01369,Hibernating
+C01370,Champions
+C01371,New & promising
+C01372,Hibernating
+C01373,At-risk high value
+C01374,Champions
+C01375,Discount seekers
+C01376,Champions
+C01377,Discount seekers
+C01378,At-risk high value
+C01379,Champions
+C01380,At-risk high value
+C01381,Loyal regulars
+C01382,New & promising
+C01383,Hibernating
+C01384,Champions
+C01385,New & promising
+C01386,Champions
+C01387,New & promising
+C01388,At-risk high value
+C01389,Hibernating
+C01390,Hibernating
+C01391,Champions
+C01392,Loyal regulars
+C01393,Champions
+C01394,New & promising
+C01395,Loyal regulars
+C01396,Loyal regulars
+C01397,At-risk high value
+C01398,Loyal regulars
+C01399,New & promising
+C01400,Loyal regulars
+C01401,Loyal regulars
+C01402,Discount seekers
+C01403,Discount seekers
+C01404,Hibernating
+C01405,Hibernating
+C01406,Discount seekers
+C01407,At-risk high value
+C01408,At-risk high value
+C01409,At-risk high value
+C01410,Loyal regulars
+C01411,Loyal regulars
+C01412,Hibernating
+C01413,Discount seekers
+C01414,Loyal regulars
+C01415,At-risk high value
+C01416,Loyal regulars
+C01417,Loyal regulars
+C01418,At-risk high value
+C01419,Discount seekers
+C01420,Champions
+C01421,Loyal regulars
+C01422,New & promising
+C01423,Discount seekers
+C01424,Discount seekers
+C01425,Loyal regulars
+C01426,New & promising
+C01427,Loyal regulars
+C01428,Champions
+C01429,Champions
+C01430,At-risk high value
+C01431,Discount seekers
+C01432,At-risk high value
+C01433,Loyal regulars
+C01434,Champions
+C01435,New & promising
+C01436,At-risk high value
+C01437,At-risk high value
+C01438,Discount seekers
+C01439,Champions
+C01440,Loyal regulars
+C01441,Loyal regulars
+C01442,Hibernating
+C01443,Loyal regulars
+C01444,Loyal regulars
+C01445,Champions
+C01446,Loyal regulars
+C01447,Hibernating
+C01448,New & promising
+C01449,Discount seekers
+C01450,Discount seekers
+C01451,New & promising
+C01452,Champions
+C01453,Champions
+C01454,Discount seekers
+C01455,Champions
+C01456,At-risk high value
+C01457,Discount seekers
+C01458,Discount seekers
+C01459,Champions
+C01460,Discount seekers
+C01461,Loyal regulars
+C01462,At-risk high value
+C01463,Discount seekers
+C01464,Hibernating
+C01465,Loyal regulars
+C01466,New & promising
+C01467,Hibernating
+C01468,Hibernating
+C01469,Loyal regulars
+C01470,Loyal regulars
+C01471,Hibernating
+C01472,Hibernating
+C01473,Hibernating
+C01474,Hibernating
+C01475,Loyal regulars
+C01476,At-risk high value
+C01477,Loyal regulars
+C01478,New & promising
+C01479,Discount seekers
+C01480,Hibernating
+C01481,Hibernating
+C01482,New & promising
+C01483,New & promising
+C01484,Hibernating
+C01485,Loyal regulars
+C01486,At-risk high value
+C01487,At-risk high value
+C01488,At-risk high value
+C01489,New & promising
+C01490,At-risk high value
+C01491,New & promising
+C01492,Hibernating
+C01493,Discount seekers
+C01494,Discount seekers
+C01495,Loyal regulars
+C01496,Hibernating
+C01497,New & promising
+C01498,At-risk high value
+C01499,Loyal regulars
+C01500,New & promising
+C01501,Loyal regulars
+C01502,Champions
+C01503,New & promising
+C01504,Hibernating
+C01505,At-risk high value
+C01506,Discount seekers
+C01507,Loyal regulars
+C01508,New & promising
+C01509,New & promising
+C01510,Discount seekers
+C01511,Discount seekers
+C01512,Champions
+C01513,Loyal regulars
+C01514,Loyal regulars
+C01515,New & promising
+C01516,Loyal regulars
+C01517,New & promising
+C01518,New & promising
+C01519,At-risk high value
+C01520,New & promising
+C01521,Hibernating
+C01522,Champions
+C01523,Champions
+C01524,At-risk high value
+C01525,Champions
+C01526,Hibernating
+C01527,New & promising
+C01528,Discount seekers
+C01529,Hibernating
+C01530,At-risk high value
+C01531,Hibernating
+C01532,Discount seekers
+C01533,Hibernating
+C01534,New & promising
+C01535,Loyal regulars
+C01536,At-risk high value
+C01537,Hibernating
+C01538,Loyal regulars
+C01539,Champions
+C01540,Discount seekers
+C01541,Discount seekers
+C01542,Champions
+C01543,Hibernating
+C01544,Loyal regulars
+C01545,New & promising
+C01546,At-risk high value
+C01547,Discount seekers
+C01548,Loyal regulars
+C01549,At-risk high value
+C01550,Champions
+C01551,At-risk high value
+C01552,Loyal regulars
+C01553,Loyal regulars
+C01554,Champions
+C01555,New & promising
+C01556,At-risk high value
+C01557,Loyal regulars
+C01558,Champions
+C01559,At-risk high value
+C01560,At-risk high value
+C01561,Hibernating
+C01562,Hibernating
+C01563,Champions
+C01564,Loyal regulars
+C01565,Discount seekers
+C01566,Hibernating
+C01567,Discount seekers
+C01568,Discount seekers
+C01569,Loyal regulars
+C01570,Loyal regulars
+C01571,Champions
+C01572,Champions
+C01573,Hibernating
+C01574,Discount seekers
+C01575,Champions
+C01576,Loyal regulars
+C01577,Discount seekers
+C01578,Champions
+C01579,Loyal regulars
+C01580,New & promising
+C01581,At-risk high value
+C01582,At-risk high value
+C01583,Discount seekers
+C01584,Loyal regulars
+C01585,Loyal regulars
+C01586,Loyal regulars
+C01587,Loyal regulars
+C01588,At-risk high value
+C01589,Loyal regulars
+C01590,Loyal regulars
+C01591,New & promising
+C01592,At-risk high value
+C01593,At-risk high value
+C01594,At-risk high value
+C01595,Loyal regulars
+C01596,New & promising
+C01597,Loyal regulars
+C01598,Hibernating
+C01599,New & promising
+C01600,Hibernating
+C01601,Loyal regulars
+C01602,At-risk high value
+C01603,Loyal regulars
+C01604,Champions
+C01605,New & promising
+C01606,Discount seekers
+C01607,At-risk high value
+C01608,Discount seekers
+C01609,Champions
+C01610,New & promising
+C01611,New & promising
+C01612,Hibernating
+C01613,Hibernating
+C01614,Champions
+C01615,Discount seekers
+C01616,Hibernating
+C01617,At-risk high value
+C01618,Hibernating
+C01619,At-risk high value
+C01620,New & promising
+C01621,New & promising
+C01622,Hibernating
+C01623,Discount seekers
+C01624,Hibernating
+C01625,Hibernating
+C01626,At-risk high value
+C01627,At-risk high value
+C01628,Discount seekers
+C01629,Loyal regulars
+C01630,Hibernating
+C01631,Hibernating
+C01632,At-risk high value
+C01633,Loyal regulars
+C01634,New & promising
+C01635,Champions
+C01636,Loyal regulars
+C01637,Hibernating
+C01638,New & promising
+C01639,Loyal regulars
+C01640,At-risk high value
+C01641,Hibernating
+C01642,New & promising
+C01643,Champions
+C01644,Hibernating
+C01645,Loyal regulars
+C01646,Loyal regulars
+C01647,Champions
+C01648,Loyal regulars
+C01649,Loyal regulars
+C01650,Loyal regulars
+C01651,Loyal regulars
+C01652,Hibernating
+C01653,New & promising
+C01654,At-risk high value
+C01655,New & promising
+C01656,Loyal regulars
+C01657,At-risk high value
+C01658,Hibernating
+C01659,Discount seekers
+C01660,At-risk high value
+C01661,New & promising
+C01662,New & promising
+C01663,At-risk high value
+C01664,At-risk high value
+C01665,At-risk high value
+C01666,At-risk high value
+C01667,Loyal regulars
+C01668,At-risk high value
+C01669,Hibernating
+C01670,Hibernating
+C01671,Champions
+C01672,New & promising
+C01673,At-risk high value
+C01674,New & promising
+C01675,Hibernating
+C01676,Hibernating
+C01677,Loyal regulars
+C01678,New & promising
+C01679,Loyal regulars
+C01680,Loyal regulars
+C01681,At-risk high value
+C01682,At-risk high value
+C01683,Hibernating
+C01684,At-risk high value
+C01685,Hibernating
+C01686,At-risk high value
+C01687,Hibernating
+C01688,New & promising
+C01689,At-risk high value
+C01690,Hibernating
+C01691,Loyal regulars
+C01692,At-risk high value
+C01693,Loyal regulars
+C01694,Champions
+C01695,Hibernating
+C01696,Champions
+C01697,At-risk high value
+C01698,Hibernating
+C01699,Loyal regulars
+C01700,New & promising
+C01701,Discount seekers
+C01702,Hibernating
+C01703,New & promising
+C01704,At-risk high value
+C01705,New & promising
+C01706,Champions
+C01707,Hibernating
+C01708,Hibernating
+C01709,Hibernating
+C01710,Discount seekers
+C01711,New & promising
+C01712,Loyal regulars
+C01713,Loyal regulars
+C01714,At-risk high value
+C01715,New & promising
+C01716,Hibernating
+C01717,Champions
+C01718,Champions
+C01719,New & promising
+C01720,Loyal regulars
+C01721,Discount seekers
+C01722,Loyal regulars
+C01723,Hibernating
+C01724,Hibernating
+C01725,New & promising
+C01726,Champions
+C01727,Loyal regulars
+C01728,New & promising
+C01729,Loyal regulars
+C01730,Discount seekers
+C01731,Hibernating
+C01732,Champions
+C01733,New & promising
+C01734,At-risk high value
+C01735,Loyal regulars
+C01736,Champions
+C01737,Loyal regulars
+C01738,Hibernating
+C01739,Champions
+C01740,Loyal regulars
+C01741,Champions
+C01742,Discount seekers
+C01743,At-risk high value
+C01744,At-risk high value
+C01745,Loyal regulars
+C01746,Loyal regulars
+C01747,At-risk high value
+C01748,Loyal regulars
+C01749,Discount seekers
+C01750,At-risk high value
+C01751,Loyal regulars
+C01752,Hibernating
+C01753,At-risk high value
+C01754,Loyal regulars
+C01755,At-risk high value
+C01756,Hibernating
+C01757,Loyal regulars
+C01758,At-risk high value
+C01759,Discount seekers
+C01760,Champions
+C01761,Hibernating
+C01762,Hibernating
+C01763,Loyal regulars
+C01764,Discount seekers
+C01765,At-risk high value
+C01766,Hibernating
+C01767,Discount seekers
+C01768,New & promising
+C01769,New & promising
+C01770,Loyal regulars
+C01771,Loyal regulars
+C01772,Hibernating
+C01773,Champions
+C01774,Hibernating
+C01775,Discount seekers
+C01776,Discount seekers
+C01777,New & promising
+C01778,New & promising
+C01779,Hibernating
+C01780,Discount seekers
+C01781,Discount seekers
+C01782,Loyal regulars
+C01783,Hibernating
+C01784,Hibernating
+C01785,At-risk high value
+C01786,Loyal regulars
+C01787,At-risk high value
+C01788,Champions
+C01789,Loyal regulars
+C01790,Discount seekers
+C01791,Hibernating
+C01792,Champions
+C01793,Champions
+C01794,New & promising
+C01795,Hibernating
+C01796,At-risk high value
+C01797,Loyal regulars
+C01798,Champions
+C01799,Loyal regulars
+C01800,Discount seekers
+C01801,Hibernating
+C01802,New & promising
+C01803,Hibernating
+C01804,Discount seekers
+C01805,Hibernating
+C01806,Discount seekers
+C01807,New & promising
+C01808,Hibernating
+C01809,Loyal regulars
+C01810,Loyal regulars
+C01811,Discount seekers
+C01812,Hibernating
+C01813,New & promising
+C01814,Loyal regulars
+C01815,Discount seekers
+C01816,Loyal regulars
+C01817,Loyal regulars
+C01818,Discount seekers
+C01819,New & promising
+C01820,Loyal regulars
+C01821,New & promising
+C01822,New & promising
+C01823,Loyal regulars
+C01824,Champions
+C01825,Hibernating
+C01826,Loyal regulars
+C01827,Hibernating
+C01828,At-risk high value
+C01829,New & promising
+C01830,At-risk high value
+C01831,Hibernating
+C01832,At-risk high value
+C01833,Champions
+C01834,New & promising
+C01835,New & promising
+C01836,Discount seekers
+C01837,Loyal regulars
+C01838,At-risk high value
+C01839,Hibernating
+C01840,New & promising
+C01841,New & promising
+C01842,Loyal regulars
+C01843,New & promising
+C01844,Discount seekers
+C01845,Loyal regulars
+C01846,Discount seekers
+C01847,At-risk high value
+C01848,Hibernating
+C01849,Hibernating
+C01850,New & promising
+C01851,New & promising
+C01852,At-risk high value
+C01853,Loyal regulars
+C01854,Discount seekers
+C01855,Discount seekers
+C01856,New & promising
+C01857,Loyal regulars
+C01858,Hibernating
+C01859,Loyal regulars
+C01860,Loyal regulars
+C01861,New & promising
+C01862,At-risk high value
+C01863,At-risk high value
+C01864,Hibernating
+C01865,Champions
+C01866,Discount seekers
+C01867,Hibernating
+C01868,New & promising
+C01869,Hibernating
+C01870,Loyal regulars
+C01871,New & promising
+C01872,At-risk high value
+C01873,New & promising
+C01874,At-risk high value
+C01875,Loyal regulars
+C01876,Discount seekers
+C01877,Loyal regulars
+C01878,Discount seekers
+C01879,New & promising
+C01880,Discount seekers
+C01881,New & promising
+C01882,Loyal regulars
+C01883,Hibernating
+C01884,Loyal regulars
+C01885,Loyal regulars
+C01886,Loyal regulars
+C01887,At-risk high value
+C01888,Champions
+C01889,Discount seekers
+C01890,Hibernating
+C01891,Loyal regulars
+C01892,Loyal regulars
+C01893,New & promising
+C01894,Hibernating
+C01895,Hibernating
+C01896,Discount seekers
+C01897,Champions
+C01898,Hibernating
+C01899,Hibernating
+C01900,Champions
+C01901,Champions
+C01902,At-risk high value
+C01903,Loyal regulars
+C01904,New & promising
+C01905,New & promising
+C01906,Hibernating
+C01907,At-risk high value
+C01908,At-risk high value
+C01909,New & promising
+C01910,Loyal regulars
+C01911,At-risk high value
+C01912,Champions
+C01913,Hibernating
+C01914,Loyal regulars
+C01915,New & promising
+C01916,At-risk high value
+C01917,Hibernating
+C01918,At-risk high value
+C01919,At-risk high value
+C01920,Champions
+C01921,Loyal regulars
+C01922,Loyal regulars
+C01923,Hibernating
+C01924,Discount seekers
+C01925,New & promising
+C01926,Discount seekers
+C01927,Champions
+C01928,At-risk high value
+C01929,Loyal regulars
+C01930,Discount seekers
+C01931,Champions
+C01932,Loyal regulars
+C01933,Hibernating
+C01934,Hibernating
+C01935,At-risk high value
+C01936,Loyal regulars
+C01937,New & promising
+C01938,Loyal regulars
+C01939,Loyal regulars
+C01940,Hibernating
+C01941,New & promising
+C01942,Hibernating
+C01943,Loyal regulars
+C01944,Champions
+C01945,Discount seekers
+C01946,Loyal regulars
+C01947,At-risk high value
+C01948,Loyal regulars
+C01949,Discount seekers
+C01950,Loyal regulars
+C01951,At-risk high value
+C01952,At-risk high value
+C01953,Hibernating
+C01954,New & promising
+C01955,Discount seekers
+C01956,New & promising
+C01957,New & promising
+C01958,Loyal regulars
+C01959,Hibernating
+C01960,New & promising
+C01961,Discount seekers
+C01962,Hibernating
+C01963,Hibernating
+C01964,New & promising
+C01965,Hibernating
+C01966,Discount seekers
+C01967,At-risk high value
+C01968,New & promising
+C01969,Discount seekers
+C01970,Discount seekers
+C01971,Hibernating
+C01972,Loyal regulars
+C01973,At-risk high value
+C01974,Discount seekers
+C01975,Loyal regulars
+C01976,Champions
+C01977,New & promising
+C01978,Hibernating
+C01979,Discount seekers
+C01980,Discount seekers
+C01981,Discount seekers
+C01982,Loyal regulars
+C01983,Hibernating
+C01984,Champions
+C01985,At-risk high value
+C01986,Hibernating
+C01987,Hibernating
+C01988,Champions
+C01989,Loyal regulars
+C01990,Hibernating
+C01991,Hibernating
+C01992,At-risk high value
+C01993,Hibernating
+C01994,At-risk high value
+C01995,At-risk high value
+C01996,New & promising
+C01997,Loyal regulars
+C01998,At-risk high value
+C01999,Champions
+C02000,Discount seekers
+C02001,At-risk high value
+C02002,New & promising
+C02003,Champions
+C02004,New & promising
+C02005,Loyal regulars
+C02006,Loyal regulars
+C02007,At-risk high value
+C02008,Hibernating
+C02009,Champions
+C02010,Hibernating
+C02011,Champions
+C02012,Loyal regulars
+C02013,New & promising
+C02014,At-risk high value
+C02015,New & promising
+C02016,Champions
+C02017,New & promising
+C02018,Discount seekers
+C02019,Loyal regulars
+C02020,At-risk high value
+C02021,Hibernating
+C02022,Discount seekers
+C02023,Champions
+C02024,At-risk high value
+C02025,Loyal regulars
+C02026,New & promising
+C02027,New & promising
+C02028,Loyal regulars
+C02029,Champions
+C02030,At-risk high value
+C02031,Discount seekers
+C02032,Loyal regulars
+C02033,Loyal regulars
+C02034,At-risk high value
+C02035,New & promising
+C02036,Hibernating
+C02037,Hibernating
+C02038,Loyal regulars
+C02039,Discount seekers
+C02040,Hibernating
+C02041,At-risk high value
+C02042,Discount seekers
+C02043,Champions
+C02044,Loyal regulars
+C02045,Hibernating
+C02046,Champions
+C02047,New & promising
+C02048,Hibernating
+C02049,Discount seekers
+C02050,Champions
+C02051,Champions
+C02052,Champions
+C02053,Loyal regulars
+C02054,Loyal regulars
+C02055,Champions
+C02056,Hibernating
+C02057,Hibernating
+C02058,New & promising
+C02059,Hibernating
+C02060,New & promising
+C02061,At-risk high value
+C02062,At-risk high value
+C02063,At-risk high value
+C02064,New & promising
+C02065,New & promising
+C02066,New & promising
+C02067,New & promising
+C02068,Hibernating
+C02069,Loyal regulars
+C02070,New & promising
+C02071,Champions
+C02072,Discount seekers
+C02073,Champions
+C02074,Hibernating
+C02075,At-risk high value
+C02076,At-risk high value
+C02077,At-risk high value
+C02078,Hibernating
+C02079,At-risk high value
+C02080,Hibernating
+C02081,Loyal regulars
+C02082,Hibernating
+C02083,Hibernating
+C02084,New & promising
+C02085,Loyal regulars
+C02086,Champions
+C02087,Hibernating
+C02088,Hibernating
+C02089,Discount seekers
+C02090,At-risk high value
+C02091,At-risk high value
+C02092,At-risk high value
+C02093,Hibernating
+C02094,At-risk high value
+C02095,Loyal regulars
+C02096,New & promising
+C02097,Hibernating
+C02098,New & promising
+C02099,At-risk high value
+C02100,Loyal regulars
+C02101,Hibernating
+C02102,At-risk high value
+C02103,Loyal regulars
+C02104,Loyal regulars
+C02105,New & promising
+C02106,Hibernating
+C02107,New & promising
+C02108,Hibernating
+C02109,New & promising
+C02110,New & promising
+C02111,Champions
+C02112,At-risk high value
+C02113,Discount seekers
+C02114,At-risk high value
+C02115,Discount seekers
+C02116,Loyal regulars
+C02117,New & promising
+C02118,Loyal regulars
+C02119,New & promising
+C02120,Loyal regulars
+C02121,Hibernating
+C02122,Hibernating
+C02123,Loyal regulars
+C02124,Loyal regulars
+C02125,Loyal regulars
+C02126,New & promising
+C02127,Hibernating
+C02128,Discount seekers
+C02129,New & promising
+C02130,Hibernating
+C02131,Hibernating
+C02132,Hibernating
+C02133,Loyal regulars
+C02134,At-risk high value
+C02135,Loyal regulars
+C02136,At-risk high value
+C02137,Loyal regulars
+C02138,New & promising
+C02139,Hibernating
+C02140,Hibernating
+C02141,At-risk high value
+C02142,Loyal regulars
+C02143,Champions
+C02144,New & promising
+C02145,Hibernating
+C02146,Hibernating
+C02147,New & promising
+C02148,At-risk high value
+C02149,Loyal regulars
+C02150,At-risk high value
+C02151,Loyal regulars
+C02152,At-risk high value
+C02153,At-risk high value
+C02154,New & promising
+C02155,At-risk high value
+C02156,Loyal regulars
+C02157,Discount seekers
+C02158,Loyal regulars
+C02159,Champions
+C02160,Loyal regulars
+C02161,At-risk high value
+C02162,Loyal regulars
+C02163,New & promising
+C02164,Champions
+C02165,New & promising
+C02166,New & promising
+C02167,At-risk high value
+C02168,Hibernating
+C02169,Discount seekers
+C02170,Champions
+C02171,New & promising
+C02172,At-risk high value
+C02173,New & promising
+C02174,At-risk high value
+C02175,Hibernating
+C02176,Hibernating
+C02177,Champions
+C02178,Champions
+C02179,Champions
+C02180,Discount seekers
+C02181,Hibernating
+C02182,Loyal regulars
+C02183,At-risk high value
+C02184,At-risk high value
+C02185,Discount seekers
+C02186,Champions
+C02187,Hibernating
+C02188,At-risk high value
+C02189,Champions
+C02190,Hibernating
+C02191,Hibernating
+C02192,Hibernating
+C02193,Loyal regulars
+C02194,Hibernating
+C02195,Hibernating
+C02196,Hibernating
+C02197,Discount seekers
+C02198,Discount seekers
+C02199,Loyal regulars
+C02200,Champions
+C02201,Loyal regulars
+C02202,At-risk high value
+C02203,Hibernating
+C02204,New & promising
+C02205,New & promising
+C02206,New & promising
+C02207,Loyal regulars
+C02208,New & promising
+C02209,Hibernating
+C02210,Loyal regulars
+C02211,Discount seekers
+C02212,At-risk high value
+C02213,Discount seekers
+C02214,Discount seekers
+C02215,Hibernating
+C02216,Discount seekers
+C02217,Hibernating
+C02218,Discount seekers
+C02219,Champions
+C02220,At-risk high value
+C02221,Loyal regulars
+C02222,Champions
+C02223,Hibernating
+C02224,Discount seekers
+C02225,New & promising
+C02226,At-risk high value
+C02227,Champions
+C02228,New & promising
+C02229,At-risk high value
+C02230,Hibernating
+C02231,Discount seekers
+C02232,Discount seekers
+C02233,Hibernating
+C02234,Champions
+C02235,At-risk high value
+C02236,Hibernating
+C02237,Hibernating
+C02238,Hibernating
+C02239,New & promising
+C02240,New & promising
+C02241,Loyal regulars
+C02242,New & promising
+C02243,At-risk high value
+C02244,Hibernating
+C02245,Champions
+C02246,Hibernating
+C02247,Champions
+C02248,New & promising
+C02249,Discount seekers
+C02250,Discount seekers
+C02251,New & promising
+C02252,Hibernating
+C02253,Loyal regulars
+C02254,Hibernating
+C02255,Hibernating
+C02256,Champions
+C02257,Champions
+C02258,Loyal regulars
+C02259,Hibernating
+C02260,Loyal regulars
+C02261,New & promising
+C02262,New & promising
+C02263,At-risk high value
+C02264,Hibernating
+C02265,Hibernating
+C02266,Discount seekers
+C02267,Hibernating
+C02268,New & promising
+C02269,New & promising
+C02270,At-risk high value
+C02271,Hibernating
+C02272,Hibernating
+C02273,Hibernating
+C02274,Champions
+C02275,Loyal regulars
+C02276,Discount seekers
+C02277,Champions
+C02278,Discount seekers
+C02279,Hibernating
+C02280,Champions
+C02281,New & promising
+C02282,New & promising
+C02283,Hibernating
+C02284,At-risk high value
+C02285,At-risk high value
+C02286,Champions
+C02287,At-risk high value
+C02288,Loyal regulars
+C02289,Discount seekers
+C02290,Hibernating
+C02291,Champions
+C02292,Loyal regulars
+C02293,Hibernating
+C02294,Loyal regulars
+C02295,Hibernating
+C02296,Loyal regulars
+C02297,Discount seekers
+C02298,Hibernating
+C02299,Champions
+C02300,Champions
+C02301,New & promising
+C02302,Discount seekers
+C02303,Champions
+C02304,Loyal regulars
+C02305,Hibernating
+C02306,Loyal regulars
+C02307,Champions
+C02308,Loyal regulars
+C02309,Loyal regulars
+C02310,Loyal regulars
+C02311,Loyal regulars
+C02312,Hibernating
+C02313,New & promising
+C02314,Champions
+C02315,New & promising
+C02316,Hibernating
+C02317,At-risk high value
+C02318,Hibernating
+C02319,Discount seekers
+C02320,Hibernating
+C02321,Hibernating
+C02322,New & promising
+C02323,Hibernating
+C02324,Hibernating
+C02325,Loyal regulars
+C02326,Champions
+C02327,Loyal regulars
+C02328,Loyal regulars
+C02329,Loyal regulars
+C02330,Hibernating
+C02331,New & promising
+C02332,Loyal regulars
+C02333,Discount seekers
+C02334,Loyal regulars
+C02335,Loyal regulars
+C02336,Champions
+C02337,Hibernating
+C02338,Discount seekers
+C02339,Hibernating
+C02340,Hibernating
+C02341,Loyal regulars
+C02342,New & promising
+C02343,New & promising
+C02344,At-risk high value
+C02345,Discount seekers
+C02346,Hibernating
+C02347,New & promising
+C02348,Hibernating
+C02349,At-risk high value
+C02350,Champions
+C02351,Loyal regulars
+C02352,New & promising
+C02353,Loyal regulars
+C02354,At-risk high value
+C02355,New & promising
+C02356,Hibernating
+C02357,At-risk high value
+C02358,Loyal regulars
+C02359,Champions
+C02360,New & promising
+C02361,At-risk high value
+C02362,At-risk high value
+C02363,At-risk high value
+C02364,Discount seekers
+C02365,At-risk high value
+C02366,Loyal regulars
+C02367,At-risk high value
+C02368,Hibernating
+C02369,Hibernating
+C02370,Champions
+C02371,New & promising
+C02372,At-risk high value
+C02373,New & promising
+C02374,Loyal regulars
+C02375,At-risk high value
+C02376,Discount seekers
+C02377,Loyal regulars
+C02378,Loyal regulars
+C02379,Loyal regulars
+C02380,Champions
+C02381,New & promising
+C02382,At-risk high value
+C02383,Discount seekers
+C02384,New & promising
+C02385,Loyal regulars
+C02386,Hibernating
+C02387,At-risk high value
+C02388,New & promising
+C02389,Hibernating
+C02390,New & promising
+C02391,Loyal regulars
+C02392,Loyal regulars
+C02393,At-risk high value
+C02394,Hibernating
+C02395,New & promising
+C02396,Champions
+C02397,At-risk high value
+C02398,Loyal regulars
+C02399,At-risk high value
+C02400,Champions
