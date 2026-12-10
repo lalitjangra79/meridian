@@ -94,18 +94,26 @@ function Shell() {
 
   return (
     <div className="flex min-h-dvh flex-col bg-bg text-fg">
-      <a href="#main" className="caps fixed top-3 left-3 z-[70] pointer-events-none inline-flex min-h-10 -translate-y-16 items-center rounded-full bg-fg px-4 py-2.5 text-[11px] text-bg opacity-0 transition-[translate,opacity] focus-visible:pointer-events-auto focus-visible:translate-y-0 focus-visible:opacity-100">
+      <a
+        href="#main"
+        className="caps fixed top-3 left-3 z-[70] pointer-events-none inline-flex -translate-y-16 items-center border border-fg bg-fg px-4 py-3 text-bg transition-[translate,opacity] focus-visible:pointer-events-auto focus-visible:translate-y-0"
+      >
         Skip to content
       </a>
-      <div className="mx-auto w-full max-w-[1304px] px-4 pt-4 sm:px-8 sm:pt-5">
-        <TopNav path={path} onOpenMenu={() => setMenuOpen(true)} onOpenShortcuts={() => setHelpOpen(true)} />
-      </div>
-      <main id="main" className="mx-auto w-full max-w-[1304px] flex-1 px-4 pt-7 pb-16 sm:px-8 sm:pt-[30px] sm:pb-24">
-        <Header models={models.filter((m) => m.stage === 'Production').length} agents={agents.filter((a) => !a.paused).length} theme={theme} onToggleTheme={toggle} />
-        <div className={route.name === 'overview' ? '' : 'mt-8 sm:mt-10'}>
-          <Page route={route} />
+
+      <div className="sheet mx-auto w-full max-w-[1600px] px-5 sm:px-10 lg:px-14">
+        <div className="pt-5 sm:pt-7">
+          <TopNav path={path} onOpenMenu={() => setMenuOpen(true)} onOpenShortcuts={() => setHelpOpen(true)} />
         </div>
-      </main>
+
+        <main id="main" className="flex-1 pt-8 pb-16 sm:pt-10 sm:pb-24">
+          <Header models={models.filter((m) => m.stage === 'Production').length} agents={agents.filter((a) => !a.paused).length} theme={theme} onToggleTheme={toggle} />
+          <div className={route.name === 'overview' ? '' : 'mt-10 sm:mt-12'}>
+            <Page route={route} />
+          </div>
+        </main>
+      </div>
+
       <Footer onOpenShortcuts={() => setHelpOpen(true)} />
 
       <ShortcutsHelp open={helpOpen} onClose={closeHelp} />

@@ -13,17 +13,20 @@ type PanelProps = {
   children: ReactNode
 }
 
-/** The raised section: panel background, serif title, caps meta. */
+/** A printed section: hairline frame, serif heading, tracked meta. */
 export function Panel({ title, meta, actions, id, className, children }: PanelProps) {
   const titleId = id ? `${id}-title` : undefined
   return (
-    <section aria-labelledby={titleId} className={cx('min-w-0 rounded-[2px] bg-panel px-5 pt-8 pb-5 sm:px-9 sm:pt-10 sm:pb-7', className)}>
-      <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-3">
-        <h2 id={titleId} className="font-serif text-[23px] leading-none font-normal tracking-[-0.01em] sm:text-[25px]">
+    <section
+      aria-labelledby={titleId}
+      className={cx('group/panel min-w-0 border border-line bg-panel/65 px-5 pt-7 pb-5 transition-colors duration-300 hover:border-fg/35 sm:px-8 sm:pt-9 sm:pb-7', className)}
+    >
+      <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-2 border-b border-line-soft pb-4">
+        <h2 id={titleId} className="font-serif text-[22px] leading-tight font-normal tracking-[-0.015em] sm:text-[25px]">
           {title}
         </h2>
         <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
-          {meta && <span className="caps tnum text-[10.5px] text-muted">{meta}</span>}
+          {meta && <span className="caps tnum text-muted">{meta}</span>}
           {actions}
         </div>
       </div>

@@ -1,35 +1,66 @@
 @import 'tailwindcss';
 
 /*
-  Design tokens. Raw values live on :root (dark) and [data-theme='light'];
-  the @theme block below maps them to Tailwind utilities (bg-bg, text-muted,
-  border-rule, ...). Switching theme swaps the raw values, so every utility,
-  SVG fill and colour-mix follows.
+  Design language: warm paper, brown ink, one accent.
 
-  Score scale: --risk (worst) -> --mid -> --high (best), used for drift,
-  quality and accuracy readings.
+  The interface is set like an editorial page, not a dashboard skin: cream
+  stock with a faint grain, Merriweather for display, Inter for text, and
+  Schoolbell only for marginal notes. Colour is a printed palette — brown ink,
+  a single ultramarine and a single ochre — never a gradient.
+
+  Every token below is exposed to Tailwind through @theme, so utilities such as
+  bg-panel, text-muted, border-rule and font-serif follow the theme switch
+  without touching a component.
 */
+
 :root,
+[data-theme='light'] {
+  --paper: #f5efdf;
+  --bg: #f5efdf;
+  --panel: #f7f2e4;
+  --raised: #fffaf0;
+  --fg: #30231e;
+  --muted: rgb(48 35 30 / 0.64);
+  --faint: rgb(48 35 30 / 0.4);
+  --rule: #30231e;
+  --line: rgb(48 35 30 / 0.18);
+  --line-soft: rgb(48 35 30 / 0.09);
+  --sand: #e4d8bf;
+  --blue: #2b3fd6;
+  --yellow: #e9b949;
+  --risk: #b33c1d;
+  --mid: rgb(48 35 30 / 0.5);
+  --high: #30231e;
+  --scrim: rgb(48 35 30 / 0.34);
+  --shadow: 0 24px 60px -32px rgb(48 35 30 / 0.45);
+  --shadow-soft: 0 1px 0 rgb(48 35 30 / 0.05);
+  color-scheme: light;
+}
+
 [data-theme='dark'] {
-  --bg: #110b09;
-  --panel: #1a1310;
-  --raised: #241b17;
-  --fg: #efe9e3;
-  --muted: #a39a92;
-  --faint: #6f665f;
-  --rule: #c9c2bb;
-  --line: rgb(239 233 227 / 0.13);
-  --line-soft: rgb(239 233 227 / 0.07);
-  --risk: #dc6941;
-  --mid: #857c75;
-  --high: #c7c0b9;
-  --scrim: rgb(8 5 4 / 0.62);
-  --shadow: 0 30px 80px -24px rgb(0 0 0 / 0.75);
-  --shadow-soft: 0 1px 0 rgb(239 233 227 / 0.06), 0 8px 24px -12px rgb(0 0 0 / 0.6);
+  --paper: #1a1410;
+  --bg: #1a1410;
+  --panel: #221a15;
+  --raised: #2a211b;
+  --fg: #f3ecdf;
+  --muted: rgb(243 236 223 / 0.66);
+  --faint: rgb(243 236 223 / 0.42);
+  --rule: #f3ecdf;
+  --line: rgb(243 236 223 / 0.2);
+  --line-soft: rgb(243 236 223 / 0.1);
+  --sand: #40342b;
+  --blue: #8fa0ff;
+  --yellow: #f0c763;
+  --risk: #e2794f;
+  --mid: rgb(243 236 223 / 0.5);
+  --high: #f3ecdf;
+  --scrim: rgb(10 8 6 / 0.6);
+  --shadow: 0 24px 60px -30px rgb(0 0 0 / 0.8);
+  --shadow-soft: 0 1px 0 rgb(243 236 223 / 0.06);
   color-scheme: dark;
 }
 
-/* Motion tokens (also used from TS through var()). */
+/* Motion tokens (also read from TS through var()). */
 :root {
   --dur-fast: 150ms;
   --dur-base: 250ms;
@@ -39,31 +70,14 @@
   --ease-draw: cubic-bezier(0.3, 0.6, 0.2, 1);
 }
 
-[data-theme='light'] {
-  --bg: #f5f0e9;
-  --panel: #ebe4da;
-  --raised: #fffaf4;
-  --fg: #1d1511;
-  --muted: #6c625a;
-  --faint: #a1978e;
-  --rule: #2a201b;
-  --line: rgb(29 21 17 / 0.14);
-  --line-soft: rgb(29 21 17 / 0.07);
-  --risk: #ad431e;
-  --mid: #b0a69d;
-  --high: #6b625a;
-  --scrim: rgb(40 30 24 / 0.32);
-  --shadow: 0 30px 80px -28px rgb(60 40 30 / 0.35);
-  --shadow-soft: 0 1px 0 rgb(29 21 17 / 0.05), 0 8px 24px -14px rgb(60 40 30 / 0.3);
-  color-scheme: light;
-}
-
 @theme inline {
-  --font-serif: 'Newsreader', 'Iowan Old Style', Georgia, serif;
-  --font-mono: 'IBM Plex Mono', ui-monospace, 'SF Mono', Menlo, monospace;
+  --font-serif: 'Merriweather', 'Iowan Old Style', Georgia, serif;
   --font-sans: 'Inter', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-mono: 'Inter', ui-sans-serif, system-ui, sans-serif;
+  --font-hand: 'Schoolbell', 'Bradley Hand ITC', cursive;
 
   --color-bg: var(--bg);
+  --color-paper: var(--paper);
   --color-panel: var(--panel);
   --color-raised: var(--raised);
   --color-fg: var(--fg);
@@ -72,6 +86,9 @@
   --color-rule: var(--rule);
   --color-line: var(--line);
   --color-line-soft: var(--line-soft);
+  --color-sand: var(--sand);
+  --color-blue: var(--blue);
+  --color-yellow: var(--yellow);
   --color-risk: var(--risk);
   --color-mid: var(--mid);
   --color-high: var(--high);
@@ -80,7 +97,7 @@
   --shadow-pop: var(--shadow);
   --shadow-soft: var(--shadow-soft);
 
-  --radius-panel: 4px;
+  --radius-panel: 0px;
 
   --animate-rise: rise 0.7s cubic-bezier(0.2, 0.7, 0.2, 1) both;
   --animate-fade: fade 0.6s ease both;
@@ -91,7 +108,7 @@
   --animate-grow-x: grow-x 0.7s cubic-bezier(0.2, 0.7, 0.2, 1) both;
 
   @keyframes rise {
-    from { opacity: 0; transform: translateY(10px); }
+    from { opacity: 0; transform: translateY(12px); }
     to { opacity: 1; transform: none; }
   }
   @keyframes fade {
@@ -104,7 +121,7 @@
   }
   @keyframes shimmer {
     0%, 100% { opacity: 1; }
-    50% { opacity: 0.45; }
+    50% { opacity: 0.4; }
   }
   @keyframes grow {
     from { transform: scaleY(0); }
@@ -121,34 +138,95 @@
 }
 
 html {
-  background: var(--bg);
+  background: var(--paper);
+  -webkit-text-size-adjust: 100%;
 }
 
 body {
   margin: 0;
-  background: var(--bg);
+  background: var(--paper);
   color: var(--fg);
   font-family: var(--font-sans);
+  font-size: 15px;
+  line-height: 1.6;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
-  font-feature-settings: 'ss01', 'cv11';
+  font-feature-settings: 'cv11', 'ss01';
   overflow-x: hidden;
 }
 
-::selection {
-  background: color-mix(in oklab, var(--risk) 45%, transparent);
+/* Printed stock: a fine grain over the whole page, never over the content. */
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background-image: url('/img/grain.jpg');
+  background-size: 320px 320px;
+  opacity: 0.05;
+  mix-blend-mode: multiply;
 }
 
-/* Wide-tracked monospace caps: KPI labels, table headers, meta line. */
+[data-theme='dark'] body::before {
+  mix-blend-mode: screen;
+  opacity: 0.035;
+}
+
+#root {
+  position: relative;
+  z-index: 1;
+}
+
+::selection {
+  background: color-mix(in oklab, var(--blue) 22%, transparent);
+}
+
+/* Tracked caps for labels, metadata and buttons. */
 .caps {
-  font-family: var(--font-mono);
+  font-family: var(--font-sans);
+  font-weight: 600;
   text-transform: uppercase;
-  letter-spacing: 0.26em;
+  letter-spacing: 0.19em;
+  font-size: 10px;
+}
+
+/* Marginal note, used sparingly (figure captions, one aside per page). */
+.hand {
+  font-family: var(--font-hand);
+  letter-spacing: 0.01em;
 }
 
 .tnum {
   font-variant-numeric: tabular-nums;
 }
+
+/* Display type: Merriweather at heavy optical weight, tight and dark. */
+.display {
+  font-family: var(--font-serif);
+  font-weight: 400;
+  letter-spacing: -0.03em;
+  line-height: 0.94;
+}
+
+/* The page frame: two hairlines running the height of the sheet. */
+.sheet {
+  position: relative;
+}
+
+.sheet::before,
+.sheet::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 1px;
+  background: var(--line);
+  pointer-events: none;
+}
+
+.sheet::before { left: 0; }
+.sheet::after { right: 0; }
 
 /* Theme swap: every colour glides for half a second, then the class is removed. */
 .theme-anim,
@@ -168,7 +246,6 @@ body {
   :focus-visible {
     outline: 1.5px solid var(--fg);
     outline-offset: 3px;
-    border-radius: 4px;
   }
 }
 

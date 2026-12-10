@@ -62,8 +62,11 @@ npm run typecheck
 - `src/components/*` — the design system: `Panel`, `Kpi`, `DataTable`, `Pill`,
   `TextTabs`, `Tag`, `Chip`, `Sparkline`, `WeeklyChart`, `Overlay`, `Field`
   controls, `Toast`, `Progress`, `Stat`, `EmptyState`, `Kbd`.
-- `src/styles.css` — warm-dark/cream tokens (Newsreader + IBM Plex Mono +
-  Inter), with a light theme. Motion respects `prefers-reduced-motion`.
+- `src/styles.css` — the paper-and-ink system: cream stock (`#f5efdf`), brown ink
+  (`#30231e`), one ultramarine and one ochre accent, Merriweather for display,
+  Inter for text and Schoolbell for marginal notes. Light and dark themes are
+  the same tokens with swapped values. Motion respects `prefers-reduced-motion`.
+- `public/img/` — the generated hero artwork and the paper grain behind it.
 - `src/worker/index.ts` — Hono Worker: `GET /api/models[?stage=]`,
   `GET /api/models/:id`, `GET /api/agents`, `GET /api/decisions[?outcome=]`,
   `GET /api/datasets`, `GET /api/insights`, `GET /api/runs`, `GET /api/health`,
