@@ -8,9 +8,9 @@ per-customer assignment and a written playbook come out.
 Everything is reproducible from one command, and the whole analysis — figures,
 tables and personas — is compiled into a single offline HTML report.
 
-**Live demo:** <https://reports-lime-three.vercel.app> — the explorer opens at the
-root; the written report is at `/segmentation_report`. Both are the same static
-files as in `reports/`, hosted on Vercel.
+**Live:** <https://meridian-a5lexs.freebuff.site/segmentation/> — the same static
+files as in `reports/`, served by the Meridian console site (the footer of the
+console links here).
 
 ```
 2,395 customers · 10 behavioural features · 6 segments
