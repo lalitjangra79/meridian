@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Thin meridian lines and nodes converging on one decision point.">
+  <rect width="800" height="600" fill="#1a1410"/>
+  <g><path d="M40 120 C 220 94, 420 146, 760 107.0" fill="none" stroke="#f3ecdf" stroke-opacity="0.36" stroke-width="1"/><path d="M40 178 C 220 155, 420 201, 760 166.5" fill="none" stroke="#f3ecdf" stroke-opacity="0.33" stroke-width="1"/><path d="M40 236 C 220 216, 420 256, 760 226.0" fill="none" stroke="#f3ecdf" stroke-opacity="0.30" stroke-width="1"/><path d="M40 294 C 220 277, 420 311, 760 285.5" fill="none" stroke="#f3ecdf" stroke-opacity="0.27" stroke-width="1"/><path d="M40 352 C 220 338, 420 366, 760 345.0" fill="none" stroke="#f3ecdf" stroke-opacity="0.24" stroke-width="1"/><path d="M40 410 C 220 399, 420 421, 760 404.5" fill="none" stroke="#f3ecdf" stroke-opacity="0.21" stroke-width="1"/><path d="M40 468 C 220 460, 420 476, 760 464.0" fill="none" stroke="#f3ecdf" stroke-opacity="0.18" stroke-width="1"/></g>
+  <g opacity="0.9"><path d="M40 352 L250 294 L420 352 L590 236 L700 294" fill="none" stroke="#8fa0ff" stroke-width="1.25" stroke-dasharray="1 7" stroke-linecap="round"/></g>
+  <path d="M40 352 L250 294 L420 352 L590 236 L700 294" fill="none" stroke="#8fa0ff" stroke-width="1.6"/>
+  <g fill="none" stroke="#f3ecdf" stroke-opacity="0.55" stroke-width="1">
+    <circle cx="700" cy="294" r="26"/><circle cx="700" cy="294" r="46" stroke-opacity="0.25"/>
+  </g>
+  <circle cx="250" cy="294" r="3.5" fill="#f3ecdf" fill-opacity="0.65"/><circle cx="420" cy="352" r="3.5" fill="#f3ecdf" fill-opacity="0.65"/><circle cx="590" cy="236" r="3.5" fill="#f3ecdf" fill-opacity="0.65"/><circle cx="700" cy="294" r="3.5" fill="#f3ecdf" fill-opacity="0.65"/>
+  <circle cx="700" cy="294" r="7" fill="#8fa0ff"/>
+  <circle cx="40" cy="352" r="4" fill="#f0c763"/>
+  <circle cx="590" cy="236" r="4" fill="#f0c763"/>
+</svg>

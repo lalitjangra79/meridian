@@ -163,8 +163,8 @@ body::before {
   inset: 0;
   z-index: 0;
   pointer-events: none;
-  background-image: url('/img/grain.jpg');
-  background-size: 320px 320px;
+  background-image: url('/img/grain-256.png');
+  background-size: 256px 256px;
   opacity: 0.05;
   mix-blend-mode: multiply;
 }
@@ -243,10 +243,6 @@ body::before {
   animation: swap-in var(--dur-base) var(--ease-out) both;
 }
 
-.media-in {
-  animation: media-in 800ms var(--ease-out) both;
-}
-
 /*
   Opacity only: a transform here would make this wrapper the containing block
   for fixed drawers and modals rendered inside the page, so they would sit on
@@ -259,11 +255,6 @@ body::before {
 
 @keyframes swap-in {
   from { opacity: 0; transform: translateY(4px); }
-  to { opacity: 1; transform: none; }
-}
-
-@keyframes media-in {
-  from { opacity: 0; transform: scale(1.015); }
   to { opacity: 1; transform: none; }
 }
 
