@@ -59,8 +59,9 @@ export function Overlay({ open, onClose, label, children, kind, className }: Ove
 
   const panelMotion =
     kind === 'drawer'
-      ? { initial: { x: reduce ? 0 : 48, opacity: 0 }, animate: { x: 0, opacity: 1 }, exit: { x: reduce ? 0 : 48, opacity: 0 } }
-      : { initial: { y: reduce ? 0 : 14, scale: reduce ? 1 : 0.985, opacity: 0 }, animate: { y: 0, scale: 1, opacity: 1 }, exit: { y: reduce ? 0 : 8, opacity: 0 } }
+      ? { initial: { x: reduce ? 0 : 36, opacity: 0 }, animate: { x: 0, opacity: 1 }, exit: { x: reduce ? 0 : 36, opacity: 0, transition: { duration: reduce ? 0 : 0.2, ease: 'easeIn' as const } } }
+      : { initial: { y: reduce ? 0 : 14, scale: reduce ? 1 : 0.985, opacity: 0 }, animate: { y: 0, scale: 1, opacity: 1 }, exit: { y: reduce ? 0 : 8, opacity: 0, transition: { duration: reduce ? 0 : 0.18 } } }
+  const panelTransition = kind === 'drawer' ? { duration: reduce ? 0 : 0.42, ease: 'easeOut' as const } : { type: 'spring' as const, stiffness: 380, damping: 38 }
 
   return (
     <AnimatePresence>
@@ -71,7 +72,7 @@ export function Overlay({ open, onClose, label, children, kind, className }: Ove
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
-            transition={{ duration: 0.25 }}
+            transition={{ duration: reduce ? 0 : 0.3, ease: 'easeOut' }}
             onClick={onClose}
           />
           <motion.div
@@ -81,7 +82,7 @@ export function Overlay({ open, onClose, label, children, kind, className }: Ove
             aria-label={label}
             tabIndex={-1}
             {...panelMotion}
-            transition={{ type: 'spring', stiffness: 380, damping: 38 }}
+            transition={panelTransition}
             className={cx(
               'scroll-thin relative flex flex-col overflow-y-auto bg-panel shadow-pop outline-none',
               kind === 'drawer'

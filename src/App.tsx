@@ -108,7 +108,7 @@ function Shell() {
 
         <main id="main" className="flex-1 pt-8 pb-16 sm:pt-10 sm:pb-24">
           <Header models={models.filter((m) => m.stage === 'Production').length} agents={agents.filter((a) => !a.paused).length} theme={theme} onToggleTheme={toggle} />
-          <div className={route.name === 'overview' ? '' : 'mt-10 sm:mt-12'}>
+          <div key={route.name} className={`page-enter ${route.name === 'overview' ? '' : 'mt-10 sm:mt-12'}`}>
             <Page route={route} />
           </div>
         </main>

@@ -74,7 +74,7 @@ export function DecisionStream({ decisions, limit = 8 }: { decisions: Decision[]
         </div>
       )}
 
-      <ul className={cx('divide-y divide-line', pending.length === 0 && 'border-t border-line')}>
+      <ul key={`${filter}-${expanded}`} className={cx('swap-in divide-y divide-line', pending.length === 0 && 'border-t border-line')}>
         {rows.map((d) => {
           const agent = agentById(d.agentId)
           const isPending = d.outcome === 'Awaiting approval'

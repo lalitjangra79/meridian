@@ -65,9 +65,9 @@ export function Header({ models, agents, theme, onToggleTheme }: HeaderProps) {
             alt="Abstract composition of the Meridian estate: geometric blocks, a grid fragment and a single blue accent."
             width={1184}
             height={880}
-            className="aspect-[4/3] w-full border border-line object-cover"
+            className="media-in aspect-[4/3] w-full border border-line object-cover"
           />
-          <figcaption className="hand mt-2 text-[13px] text-muted">Fig. 01 — twelve models, eight agents, one ledger.</figcaption>
+          <figcaption className="hand mt-2 animate-fade text-[13px] text-muted [animation-delay:300ms]">Fig. 01 — twelve models, eight agents, one ledger.</figcaption>
         </figure>
       </div>
     </header>
