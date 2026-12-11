@@ -2,7 +2,6 @@ import gsap from 'gsap'
 import { CustomEase } from 'gsap/CustomEase'
 import { Flip } from 'gsap/Flip'
 import { ScrollTrigger } from 'gsap/ScrollTrigger'
-import { SplitText } from 'gsap/SplitText'
 import type Lenis from 'lenis'
 
 /*
@@ -36,7 +35,7 @@ let registered = false
 /** Register GSAP plugins and easings once, before any timeline runs. */
 export function registerMotion() {
   if (registered || typeof window === 'undefined') return
-  gsap.registerPlugin(ScrollTrigger, Flip, SplitText, CustomEase)
+  gsap.registerPlugin(ScrollTrigger, Flip, CustomEase)
   CustomEase.create('expo', eases.expo)
   CustomEase.create('soft', eases.soft)
   gsap.defaults({ ease: 'expo', duration: dur.base })
@@ -57,4 +56,4 @@ export function scrollToTop() {
   else window.scrollTo(0, 0)
 }
 
-export { gsap, ScrollTrigger, Flip, SplitText }
+export { gsap, ScrollTrigger, Flip }

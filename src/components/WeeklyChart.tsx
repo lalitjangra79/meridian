@@ -1,10 +1,9 @@
-import { useId, useState, type KeyboardEvent } from 'react'
-
-import { AnimatePresence, motion } from 'motion/react'
+import { useEffect, useId, useRef, useState, type KeyboardEvent } from 'react'
 
 import { isoFromToday } from '../data'
 import { cx } from '../lib/cx'
 import { dayMonth } from '../lib/format'
+import { dur, gsap, prefersReducedMotion } from '../lib/motion'
 import { useWidth } from '../lib/useWidth'
 
 type WeeklyChartProps = {
@@ -32,6 +31,30 @@ type WeeklyChartProps = {
 export function WeeklyChart({ values, kind, label, domain, height = 240, threshold, reference, range, format = String, barColor }: WeeklyChartProps) {
   const [wrap, width] = useWidth<HTMLDivElement>()
   const [hover, setHover] = useState<number | null>(null)
+  const lineRef = useRef<SVGPathElement>(null)
+  const barsRef = useRef<SVGGElement>(null)
+
+  // Lines draw and bars grow once, when the chart first comes into view.
+  useEffect(() => {
+    const trigger = wrap.current
+    if (!trigger || prefersReducedMotion()) return
+    const line = lineRef.current
+    const bars = barsRef.current ? [...barsRef.current.querySelectorAll('rect')] : []
+    const ctx = gsap.context(() => {
+      const scrollTrigger = { trigger, start: 'top 88%', once: true }
+      if (line) {
+        gsap.fromTo(line, { strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: dur.draw, ease: 'soft', scrollTrigger, immediateRender: false })
+      }
+      if (bars.length) {
+        gsap.fromTo(
+          bars,
+          { scaleY: 0 },
+          { scaleY: 1, duration: dur.slow, ease: 'soft', stagger: 0.018, scrollTrigger, transformOrigin: 'bottom center', immediateRender: false },
+        )
+      }
+    }, trigger)
+    return () => ctx.revert()
+  }, [values, kind, wrap])
   const gid = useId()
   const n = values.length
   const lo = domain?.[0] ?? 0
@@ -113,24 +136,25 @@ export function WeeklyChart({ values, kind, label, domain, height = 240, thresho
         {kind === 'line' ? (
           <>
             <path d={`${d} L${x(n - 1)},${y(lo)} L${x(0)},${y(lo)} Z`} fill={`url(#${gid})`} className="animate-fade" />
-            <path d={d} pathLength={1} strokeDasharray="1" fill="none" stroke="var(--fg)" strokeOpacity={0.85} strokeWidth={1.5} strokeLinejoin="round" strokeLinecap="round" className="animate-draw" />
+            <path ref={lineRef} d={d} pathLength={1} strokeDasharray="1" fill="none" stroke="var(--fg)" strokeOpacity={0.85} strokeWidth={1.5} strokeLinejoin="round" strokeLinecap="round" />
             <circle cx={x(n - 1)} cy={y(values[n - 1]!)} r={4} fill="var(--risk)" className="animate-fade [animation-delay:0.9s]" />
           </>
         ) : (
-          values.map((v, i) => (
-            <rect
-              key={i}
-              x={x(i) - Math.max(1.5, step * 0.32)}
-              width={Math.max(3, step * 0.64)}
-              y={y(v)}
-              height={Math.max(0, y(lo) - y(v))}
-              rx={1.5}
-              fill={barColor ? barColor(v, i) : 'var(--muted)'}
-              fillOpacity={hover === null || hover === i ? (ws !== null && i < ws ? 0.55 : 1) : 0.4}
-              className="origin-bottom animate-grow [transform-box:fill-box]"
-              style={{ animationDelay: `${i * 18}ms`, transition: 'fill-opacity 0.15s' }}
-            />
-          ))
+          <g ref={barsRef}>
+            {values.map((v, i) => (
+              <rect
+                key={i}
+                x={x(i) - Math.max(1.5, step * 0.32)}
+                width={Math.max(3, step * 0.64)}
+                y={y(v)}
+                height={Math.max(0, y(lo) - y(v))}
+                rx={1.5}
+                fill={barColor ? barColor(v, i) : 'var(--muted)'}
+                fillOpacity={hover === null || hover === i ? (ws !== null && i < ws ? 0.55 : 1) : 0.4}
+                style={{ transformBox: 'fill-box', transformOrigin: 'bottom', transition: 'fill-opacity 0.15s' }}
+              />
+            ))}
+          </g>
         )}
         {threshold !== undefined && threshold > lo && threshold < hi && (
           <g>
@@ -147,21 +171,16 @@ export function WeeklyChart({ values, kind, label, domain, height = 240, thresho
           </g>
         )}
       </svg>
-      <AnimatePresence>
-        {hover !== null && (
-          <motion.div
-            initial={{ opacity: 0, y: 4 }}
-            animate={{ opacity: 1, y: 0 }}
-            exit={{ opacity: 0, transition: { duration: 0.1 } }}
-            transition={{ duration: 0.14 }}
-            className={cx('pointer-events-none absolute top-0 z-10 rounded-[6px] border border-line bg-raised px-3 py-2 shadow-pop')}
-            style={{ left: Math.min(W - 70, Math.max(70, x(hover))), translate: '-50% -70%' }}
-          >
-            <div className="caps text-[9.5px] tracking-[0.2em] text-muted">{hover === n - 1 ? 'This week' : `Week of ${weekDate(hover)}`}</div>
-            <div className="tnum mt-0.5 font-mono text-[15px]">{format(values[hover]!)}</div>
-          </motion.div>
-        )}
-      </AnimatePresence>
+      {hover !== null && (
+        <div
+          key={hover}
+          className={cx('tip-in pointer-events-none absolute top-0 z-10 rounded-[6px] border border-line bg-raised px-3 py-2 shadow-pop')}
+          style={{ left: Math.min(W - 70, Math.max(70, x(hover))), translate: '-50% -70%' }}
+        >
+          <div className="caps text-[9.5px] tracking-[0.2em] text-muted">{hover === n - 1 ? 'This week' : `Week of ${weekDate(hover)}`}</div>
+          <div className="tnum mt-0.5 font-mono text-[15px]">{format(values[hover]!)}</div>
+        </div>
+      )}
       <span className="sr-only" aria-live="polite">
         {hover !== null ? `${hover === n - 1 ? 'This week' : `Week of ${weekDate(hover)}`}: ${format(values[hover]!)}` : ''}
       </span>

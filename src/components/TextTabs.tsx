@@ -1,7 +1,5 @@
 import { useRef, type KeyboardEvent } from 'react'
 
-import { motion } from 'motion/react'
-
 import { cx } from '../lib/cx'
 
 type TextTabsProps<T extends string | number> = {
@@ -57,12 +55,13 @@ export function TextTabs<T extends string | number>({ options, value, onChange, 
               )}
             >
               {format ? format(opt) : String(opt)}
-              <motion.span
+              <span
                 aria-hidden="true"
-                initial={false}
-                animate={{ opacity: active ? 1 : 0, scaleX: active ? 1 : 0.4 }}
-                transition={{ duration: 0.25 }}
-                className={cx('absolute left-1/2 size-[3px] -translate-x-1/2 rounded-full bg-fg/70', variant === 'caps' ? '-bottom-0.5' : '-bottom-1')}
+                className={cx(
+                  'tab-dot absolute left-1/2 size-[3px] -translate-x-1/2 rounded-full bg-fg/70',
+                  active ? 'scale-x-100 opacity-100' : 'scale-x-[0.4] opacity-0',
+                  variant === 'caps' ? '-bottom-0.5' : '-bottom-1',
+                )}
               />
             </button>
           </div>

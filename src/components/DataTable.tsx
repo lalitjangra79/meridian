@@ -1,10 +1,9 @@
-import { useMemo, useState, type ReactNode } from 'react'
+import { useLayoutEffect, useMemo, useRef, useState, type ReactNode } from 'react'
 
-import { motion } from 'motion/react'
 import { ArrowDown, ArrowUp } from 'lucide-react'
 
 import { cx } from '../lib/cx'
-import { useReducedMotion } from '../lib/useReducedMotion'
+import { dur, Flip, gsap, prefersReducedMotion } from '../lib/motion'
 
 export type Column<T> = {
   key: string
@@ -33,8 +32,6 @@ type DataTableProps<T> = {
   empty?: ReactNode
   /** Minimum table width before it scrolls sideways inside its panel. */
   minWidth?: number
-  /** Delay the row entrance (ms), e.g. to follow the page entrance. */
-  enterDelay?: number
   className?: string
 }
 
@@ -43,9 +40,13 @@ type DataTableProps<T> = {
  * caps headers with an arrow, rows that animate into place when re-sorted and
  * open on click / Enter / Space.
  */
-export function DataTable<T>({ label, columns, rows, rowKey, rowLabel, onRowClick, defaultSort, empty, minWidth = 0, enterDelay = 400, className }: DataTableProps<T>) {
-  const reduce = useReducedMotion()
+export function DataTable<T>({ label, columns, rows, rowKey, rowLabel, onRowClick, defaultSort, empty, minWidth = 0, className }: DataTableProps<T>) {
   const [sort, setSort] = useState(defaultSort ?? { key: columns[0]!.key, dir: 1 as 1 | -1 })
+  const host = useRef<HTMLDivElement>(null)
+  const snapshot = useRef<ReturnType<typeof Flip.getState> | null>(null)
+  const pending = useRef<ReturnType<typeof Flip.getState> | null>(null)
+  const flip = useRef<gsap.core.Timeline | null>(null)
+  const first = useRef(true)
   const grid = columns.map((c) => c.width).join(' ')
 
   const sorted = useMemo(() => {
@@ -59,11 +60,47 @@ export function DataTable<T>({ label, columns, rows, rowKey, rowLabel, onRowClic
     })
   }, [rows, columns, sort])
 
-  const toggle = (c: Column<T>) => setSort((s) => (s.key === c.key ? { key: c.key, dir: s.dir === 1 ? -1 : 1 } : { key: c.key, dir: c.firstDir ?? 1 }))
+  const toggle = (c: Column<T>) => {
+    const el = host.current
+    if (el && !prefersReducedMotion()) pending.current = Flip.getState(el.querySelectorAll<HTMLElement>('[data-flip-id]'))
+    setSort((s) => (s.key === c.key ? { key: c.key, dir: s.dir === 1 ? -1 : 1 } : { key: c.key, dir: c.firstDir ?? 1 }))
+  }
+
+  // Rows move to their new places with Flip on sort or filter. The snapshot of
+  // the previous commit is what gives Flip its "before" boxes.
+  useLayoutEffect(() => {
+    const el = host.current
+    if (!el) return
+    const targets = el.querySelectorAll<HTMLElement>('[data-flip-id]')
+    const reduce = prefersReducedMotion()
+    const state = pending.current ?? (first.current ? null : snapshot.current)
+    if (state && !reduce && targets.length > 0) {
+      flip.current?.progress(1).kill()
+      // Do not call Flip.getState while a flip runs: it reverts that flip.
+      // The snapshot for the next change is taken when this one settles.
+      flip.current = Flip.from(state, {
+        targets: [...targets],
+        duration: dur.base,
+        ease: 'soft',
+        absolute: false,
+        onEnter: (els) => gsap.fromTo(els, { opacity: 0 }, { opacity: 1, duration: dur.fast }),
+        onComplete: () => {
+          snapshot.current = Flip.getState(targets)
+        },
+      })
+    } else {
+      snapshot.current = Flip.getState(targets)
+    }
+    pending.current = null
+    first.current = false
+    return () => {
+      flip.current?.progress(1).kill()
+    }
+  }, [sorted])
 
   return (
     <div className={cx('scroll-thin overflow-x-auto', className)}>
-      <div role="table" aria-label={label} aria-rowcount={sorted.length + 1} style={{ minWidth }}>
+      <div ref={host} role="table" aria-label={label} aria-rowcount={sorted.length + 1} style={{ minWidth }}>
         <div role="row" className="grid items-center border-b border-line pb-3" style={{ gridTemplateColumns: grid }}>
           {columns.map((c) => {
             const active = sort.key === c.key
@@ -93,13 +130,10 @@ export function DataTable<T>({ label, columns, rows, rowKey, rowLabel, onRowClic
           })}
         </div>
 
-        {sorted.map((row, i) => (
-          <motion.div
+        {sorted.map((row) => (
+          <div
             key={rowKey(row)}
-            layout={reduce ? false : 'position'}
-            initial={reduce ? false : { opacity: 0, y: 6 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ layout: { type: 'spring', stiffness: 420, damping: 40 }, delay: Math.min(i, 12) * 0.03 + enterDelay / 1000, duration: 0.4 }}
+            data-flip-id={rowKey(row)}
             role="row"
             aria-label={rowLabel?.(row)}
             tabIndex={onRowClick ? 0 : undefined}
@@ -118,7 +152,7 @@ export function DataTable<T>({ label, columns, rows, rowKey, rowLabel, onRowClic
                 {c.cell(row)}
               </div>
             ))}
-          </motion.div>
+          </div>
         ))}
 
         {sorted.length === 0 && empty}

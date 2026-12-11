@@ -128,7 +128,6 @@ export function Models() {
           onRowClick={setSelected}
           defaultSort={{ key: 'model', dir: 1 }}
           minWidth={980}
-          enterDelay={120}
           empty={<EmptyState title="No models match">Try a different stage or clear the search.</EmptyState>}
         />
       </div>

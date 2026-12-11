@@ -26,6 +26,14 @@ const LADDER: Array<{ level: AutonomyLevel; hint: string }> = [
   { level: 'Fully autonomous', hint: 'Acts inside its guardrails' },
 ]
 
+/** What the boundary means at each level; shown as text, never colour alone. */
+const BOUNDARY: Record<AutonomyLevel, string> = {
+  Observe: 'Reads signals. No action executes.',
+  Recommend: 'Proposes actions. None execute.',
+  'Act with approval': 'Drafts actions. A person approves each one.',
+  'Fully autonomous': 'Acts inside guardrails. Spend over the limit still waits.',
+}
+
 function AgentCard({ agent }: { agent: LiveAgent }) {
   const { setAutonomy, toggleAgent, settings } = useStore()
   const toast = useToast()
@@ -43,6 +51,8 @@ function AgentCard({ agent }: { agent: LiveAgent }) {
             : 'Signals and recommendations only — no actions.'
     toast.show({ tone: level === 'Fully autonomous' ? 'success' : 'info', title: `${agent.name} · ${level}`, body })
   }
+
+  const step = Math.max(0, AUTONOMY.indexOf(agent.autonomy))
 
   return (
     <article className="flex animate-rise flex-col rounded-[2px] bg-panel p-5 sm:p-7">
@@ -101,6 +111,17 @@ function AgentCard({ agent }: { agent: LiveAgent }) {
             )
           })}
         </div>
+
+        {/* The boundary slides to the granted level; the line names the effect. */}
+        <div className="relative mt-3 h-[3px] w-full bg-fg/[0.09]" aria-hidden="true">
+          <div className="absolute inset-y-0 left-0 w-full origin-left bg-fg/55 transition-transform duration-300 ease-out" style={{ transform: `scaleX(${(step + 1) / 4})` }} />
+          <div className="absolute inset-y-0 left-0 w-1/4 transition-transform duration-300 ease-out" style={{ transform: `translateX(${step * 100}%)` }}>
+            <span className="absolute -top-[3px] -left-px h-[9px] w-[2px] bg-fg" />
+          </div>
+        </div>
+        <p role="status" aria-live="polite" className="caps mt-2 text-[8.5px] leading-relaxed tracking-[0.14em] text-muted">
+          {BOUNDARY[agent.autonomy]}
+        </p>
 
         <div className="mt-3.5 flex flex-wrap items-center gap-1.5">
           {agent.guardrails.slice(0, 2).map((g) => (

@@ -176,7 +176,6 @@ export function Training() {
           onRowClick={setSelected}
           defaultSort={{ key: 'run', dir: 1 }}
           minWidth={1040}
-          enterDelay={120}
         />
       </div>
       <p className="mt-4 text-[12px] text-muted">

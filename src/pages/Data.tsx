@@ -3,6 +3,7 @@ import { useMemo, useState } from 'react'
 import { Download, TriangleAlert } from 'lucide-react'
 
 import { DatasetDrawer } from '../app/DatasetDrawer'
+import { LineageFlow } from '../app/LineageFlow'
 import { DataTable, type Column } from '../components/DataTable'
 import { EmptyState } from '../components/EmptyState'
 import { PageHeader } from '../components/PageHeader'
@@ -99,6 +100,10 @@ export function Data() {
       </dl>
 
       <div className="mt-8">
+        <LineageFlow />
+      </div>
+
+      <div className="mt-6">
         <Panel id="incidents" title="Quality incidents" meta={`${incidents.length} open · blocks promotion`}>
           <ul className="mt-5 divide-y divide-line border-t border-line">
             {incidents.map((d) => (
@@ -135,7 +140,6 @@ export function Data() {
           onRowClick={setSelected}
           defaultSort={{ key: 'quality', dir: -1 }}
           minWidth={900}
-          enterDelay={120}
           empty={<EmptyState title="No data products here">Choose another domain.</EmptyState>}
         />
       </div>

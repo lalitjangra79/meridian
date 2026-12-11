@@ -14,7 +14,7 @@ const themes = ['light', 'dark']
 
 mkdirSync(folder, { recursive: true })
 const browser = await chromium.launch({ executablePath })
-const context = await browser.newContext({ deviceScaleFactor: 1, reducedMotion: 'reduce' })
+const context = await browser.newContext({ deviceScaleFactor: 1 })
 
 for (const theme of themes) {
   for (const size of widths) {

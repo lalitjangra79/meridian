@@ -1,4 +1,3 @@
-import { motion } from 'motion/react'
 import { Menu } from 'lucide-react'
 
 import { Link } from '../components/Link'
@@ -29,9 +28,7 @@ export function TopNav({ path, onOpenMenu, onOpenShortcuts }: { path: string; on
                   className={cx('caps relative inline-block py-1 transition-colors duration-200', active ? 'text-fg' : 'text-muted hover:text-fg')}
                 >
                   {item.label}
-                  {active && (
-                    <motion.span layoutId="nav-rule" aria-hidden="true" className="absolute -bottom-[13px] left-0 h-px w-full bg-fg" transition={{ type: 'spring', stiffness: 480, damping: 42 }} />
-                  )}
+                  {active && <span aria-hidden="true" className="nav-rule absolute -bottom-[13px] left-0 h-px w-full bg-fg" />}
                 </Link>
               </li>
             )

@@ -272,6 +272,16 @@ body::before {
   to { transform: none; }
 }
 
+/* A changed ledger row takes one short ochre wash, then returns to paper. */
+.flash-row {
+  animation: row-flash 900ms var(--ease-out) both;
+}
+
+@keyframes row-flash {
+  from { background-color: color-mix(in oklab, var(--yellow) 24%, transparent); }
+  to { background-color: transparent; }
+}
+
 /* Theme swap: every colour glides for half a second, then the class is removed. */
 .theme-anim,
 .theme-anim *,
@@ -363,3 +373,12 @@ body::before {
     transition-delay: 0ms !important;
   }
 }
+
+/* Small entrance states that Motion used to own, kept in CSS so the main bundle stays light. */
+.nav-rule { transform-origin: left; animation: nav-rule 0.34s var(--ease-out) both; }
+.tab-dot { transition: opacity 0.25s var(--ease-out), transform 0.25s var(--ease-out); }
+.toast-in { animation: toast-in 0.34s var(--ease-out) both; }
+.tip-in { animation: tip-in 0.14s var(--ease-out) both; }
+@keyframes nav-rule { from { opacity: 0; transform: scaleX(0.2); } to { opacity: 1; transform: none; } }
+@keyframes toast-in { from { opacity: 0; transform: translateY(12px) scale(0.98); } to { opacity: 1; transform: none; } }
+@keyframes tip-in { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }

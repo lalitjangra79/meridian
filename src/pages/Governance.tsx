@@ -207,7 +207,6 @@ export function Governance() {
               rowKey={(d) => d.id}
               defaultSort={{ key: 'time', dir: -1 }}
               minWidth={780}
-              enterDelay={80}
             />
           </div>
           <p className="mt-4 border-t border-line pt-3 text-[12px] leading-relaxed text-muted">

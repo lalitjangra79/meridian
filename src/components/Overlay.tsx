@@ -1,9 +1,9 @@
-import { useEffect, useRef, type ReactNode } from 'react'
+import { useEffect, useLayoutEffect, useRef, useState, type ReactNode } from 'react'
 
-import { AnimatePresence, motion } from 'motion/react'
 import { X } from 'lucide-react'
 
 import { cx } from '../lib/cx'
+import { gsap } from '../lib/motion'
 import { useReducedMotion } from '../lib/useReducedMotion'
 
 type OverlayProps = {
@@ -22,6 +22,44 @@ const FOCUSABLE = 'a[href],button:not([disabled]),input:not([disabled]),select:n
 export function Overlay({ open, onClose, label, children, kind, className }: OverlayProps) {
   const reduce = useReducedMotion()
   const panelRef = useRef<HTMLDivElement>(null)
+  const scrimRef = useRef<HTMLDivElement>(null)
+  const [mounted, setMounted] = useState(open)
+
+  // Mount before the enter animation so the panel exists when it starts.
+  useEffect(() => {
+    if (open) setMounted(true)
+  }, [open])
+
+  useLayoutEffect(() => {
+    if (!open || !mounted) return
+    const panel = panelRef.current
+    const scrim = scrimRef.current
+    if (!panel || !scrim || reduce) return
+    const tl = gsap.timeline()
+    tl.fromTo(scrim, { opacity: 0 }, { opacity: 1, duration: 0.3, ease: 'power2.out' }, 0)
+    if (kind === 'drawer') tl.fromTo(panel, { x: 36, opacity: 0 }, { x: 0, opacity: 1, duration: 0.42, ease: 'power3.out' }, 0)
+    else tl.fromTo(panel, { y: 14, scale: 0.985, opacity: 0 }, { y: 0, scale: 1, opacity: 1, duration: 0.5, ease: 'expo.out' }, 0)
+    return () => {
+      tl.kill()
+    }
+  }, [open, mounted, reduce, kind])
+
+  // Keep the panel mounted for the exit animation, then remove it.
+  useEffect(() => {
+    if (open || !mounted) return
+    const panel = panelRef.current
+    const scrim = scrimRef.current
+    if (!panel || !scrim || reduce) {
+      setMounted(false)
+      return
+    }
+    const tl = gsap.timeline({ onComplete: () => setMounted(false) })
+    tl.to(scrim, { opacity: 0, duration: 0.2, ease: 'power1.in' }, 0)
+    tl.to(panel, kind === 'drawer' ? { x: 24, opacity: 0, duration: 0.2, ease: 'power1.in' } : { y: 8, opacity: 0, duration: 0.18, ease: 'power1.in' }, 0)
+    return () => {
+      tl.kill()
+    }
+  }, [open, mounted, reduce, kind])
 
   useEffect(() => {
     if (!open) return
@@ -57,53 +95,34 @@ export function Overlay({ open, onClose, label, children, kind, className }: Ove
     }
   }, [open, onClose])
 
-  const panelMotion =
-    kind === 'drawer'
-      ? { initial: { x: reduce ? 0 : 36, opacity: 0 }, animate: { x: 0, opacity: 1 }, exit: { x: reduce ? 0 : 36, opacity: 0, transition: { duration: reduce ? 0 : 0.2, ease: 'easeIn' as const } } }
-      : { initial: { y: reduce ? 0 : 14, scale: reduce ? 1 : 0.985, opacity: 0 }, animate: { y: 0, scale: 1, opacity: 1 }, exit: { y: reduce ? 0 : 8, opacity: 0, transition: { duration: reduce ? 0 : 0.18 } } }
-  const panelTransition = kind === 'drawer' ? { duration: reduce ? 0 : 0.42, ease: 'easeOut' as const } : { type: 'spring' as const, stiffness: 380, damping: 38 }
+  if (!open && !mounted) return null
 
   return (
-    <AnimatePresence>
-      {open && (
-        <div className={cx('fixed inset-0 z-50 flex', kind === 'drawer' ? 'justify-end' : 'items-center justify-center p-4')}>
-          <motion.div
-            className="absolute inset-0 bg-scrim backdrop-blur-[2px]"
-            initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
-            exit={{ opacity: 0 }}
-            transition={{ duration: reduce ? 0 : 0.3, ease: 'easeOut' }}
-            onClick={onClose}
-          />
-          <motion.div
-            ref={panelRef}
-            data-lenis-prevent
-            role="dialog"
-            aria-modal="true"
-            aria-label={label}
-            tabIndex={-1}
-            {...panelMotion}
-            transition={panelTransition}
-            className={cx(
-              'scroll-thin relative flex flex-col overflow-y-auto bg-panel shadow-pop outline-none',
-              kind === 'drawer'
-                ? 'h-full w-full max-w-[460px] border-l border-line'
-                : 'max-h-[min(86vh,760px)] w-full max-w-[680px] rounded-panel border border-line',
-              className,
-            )}
-          >
-            <button
-              type="button"
-              onClick={onClose}
-              aria-label="Close"
-              className="absolute top-5 right-5 z-10 grid size-8 max-sm:size-10 max-sm:top-3 max-sm:right-3 cursor-pointer place-items-center rounded-full text-muted transition-colors hover:bg-fg/[0.07] hover:text-fg"
-            >
-              <X className="size-4" strokeWidth={1.75} />
-            </button>
-            {children}
-          </motion.div>
-        </div>
-      )}
-    </AnimatePresence>
+    <div className={cx('fixed inset-0 z-50 flex', kind === 'drawer' ? 'justify-end' : 'items-center justify-center p-4')}>
+      <div ref={scrimRef} className="absolute inset-0 bg-scrim backdrop-blur-[2px]" onClick={onClose} />
+      <div
+        ref={panelRef}
+        data-lenis-prevent
+        role="dialog"
+        aria-modal="true"
+        aria-label={label}
+        tabIndex={-1}
+        className={cx(
+          'scroll-thin relative flex flex-col overflow-y-auto bg-panel shadow-pop outline-none',
+          kind === 'drawer' ? 'h-full w-full max-w-[460px] border-l border-line' : 'max-h-[min(86vh,760px)] w-full max-w-[680px] rounded-panel border border-line',
+          className,
+        )}
+      >
+        <button
+          type="button"
+          onClick={onClose}
+          aria-label="Close"
+          className="absolute top-5 right-5 z-10 grid size-8 max-sm:size-10 max-sm:top-3 max-sm:right-3 cursor-pointer place-items-center rounded-full text-muted transition-colors hover:bg-fg/[0.07] hover:text-fg"
+        >
+          <X className="size-4" strokeWidth={1.75} />
+        </button>
+        {children}
+      </div>
+    </div>
   )
 }

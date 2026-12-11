@@ -1,10 +1,8 @@
 import { createContext, useCallback, useContext, useMemo, useRef, useState, type ReactNode } from 'react'
 
-import { AnimatePresence, motion } from 'motion/react'
 import { Check, Info, TriangleAlert, X } from 'lucide-react'
 
 import { cx } from '../lib/cx'
-import { useReducedMotion } from '../lib/useReducedMotion'
 
 export type ToastTone = 'success' | 'info' | 'error'
 type Toast = { id: number; tone: ToastTone; title: string; body?: string; action?: { label: string; run: () => void } }
@@ -25,7 +23,6 @@ const icons: Record<ToastTone, ReactNode> = {
 export function ToastProvider({ children }: { children: ReactNode }) {
   const [toasts, setToasts] = useState<Toast[]>([])
   const seq = useRef(0)
-  const reduce = useReducedMotion()
   const dismiss = useCallback((id: number) => setToasts((t) => t.filter((x) => x.id !== id)), [])
   const show = useCallback(
     (t: Omit<Toast, 'id'>) => {
@@ -41,21 +38,11 @@ export function ToastProvider({ children }: { children: ReactNode }) {
     <Ctx.Provider value={api}>
       {children}
       <div aria-live="polite" aria-label="Notifications" role="region" className="pointer-events-none fixed right-4 bottom-4 left-4 z-[60] flex flex-col items-end gap-2.5 sm:left-auto">
-        <AnimatePresence initial={false}>
-          {toasts.map((t) => (
-            <motion.div
-              key={t.id}
-              layout={!reduce}
-              initial={{ opacity: 0, y: reduce ? 0 : 12, scale: reduce ? 1 : 0.98 }}
-              animate={{ opacity: 1, y: 0, scale: 1 }}
-              exit={{ opacity: 0, x: reduce ? 0 : 24, transition: { duration: 0.18 } }}
-              transition={{ type: 'spring', stiffness: 420, damping: 34 }}
-              className="pointer-events-auto w-full max-w-[360px]"
-            >
-              <ToastCard toast={t} onClose={() => dismiss(t.id)} />
-            </motion.div>
-          ))}
-        </AnimatePresence>
+        {toasts.map((t) => (
+          <div key={t.id} className="toast-in pointer-events-auto w-full max-w-[360px]">
+            <ToastCard toast={t} onClose={() => dismiss(t.id)} />
+          </div>
+        ))}
       </div>
     </Ctx.Provider>
   )
