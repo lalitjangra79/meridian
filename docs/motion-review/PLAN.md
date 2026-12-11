@@ -1,6 +1,6 @@
 # Motion review — Meridian
 
-Checked: 2026-12-11. Framework: Vite 8 + React 19 + Hono Worker, Tailwind 4 tokens in `src/styles.css`, tiny History-API router in `src/lib/router.ts`. Existing micro-motion: `motion/react` (nav rule, drawer/spring, toasts, table layout) and CSS keyframes (paper grain, chart draw).
+Checked: 2026-12-11. Framework: Vite 8 + React 19 + Hono Worker, Tailwind 4 tokens in `src/styles.css`, tiny History-API router in `src/lib/router.ts`. Existing micro-motion before this work: `motion/react` (nav rule, drawer/spring, toasts, table layout) and CSS keyframes (paper grain, chart draw). `motion/react` is now removed, so GSAP is the only animation library and the main bundle is smaller.
 
 Screenshots before the change: `docs/motion-review/before/` (7 routes × 1440/768/390 × light/dark = 42 files).
 
@@ -53,7 +53,7 @@ Tokens in `src/lib/motion.ts`: `expo = 0.16,1,0.3,1`, `soft = 0.45,0,0.15,1`. Du
 
 ## Global
 - Route change: a paper wipe covers instantly, then leaves in 0.6 s. URL, back/forward, focus to the page title inside `<main>`, and a polite page announcement are kept.
-- Nav: the active hairline slides between items (`layoutId`, existing).
+- Nav: the active hairline draws in under the current item (CSS scaleX, no layout animation — the old shared-layout rule went with `motion/react`).
 - Primary buttons: magnetic pull up to 6 px on fine pointers only, off for reduced motion.
 - Off-screen and hidden tabs pause the shader, ScrollTrigger work and Lenis.
 
@@ -63,6 +63,27 @@ Tokens in `src/lib/motion.ts`: `expo = 0.16,1,0.3,1`, `soft = 0.45,0,0.15,1`. Du
 - The ledger has no server-pushed entries, so “new entry” means an outcome changed by an operator in this browser.
 - No status is conveyed by colour or motion alone; tags keep text and a dot/icon.
 
+## Evidence
+
+- Build, typecheck, vitest: all pass. There is no ESLint config, so typecheck plus
+the Playwright suite is the lint gate.
+- `npm run test:e2e` (Playwright, `tests/motion.e2e.ts`, production build served
+with gzip by `scripts/serve-dist.mjs`): 8/8 pass — all six routes and 404 with no
+page errors; route URL + focus + wipe; shader canvas draws frames and survives a
+theme change; reduced motion shows the SVG hero and all content; filter, sort and
+the row drawer; ledger trace and Approve all; Tab → skip link, row Enter/Escape;
+390 px with no horizontal overflow and the lineage visible.
+- Lighthouse 12, mobile, simulated slow 4G: performance 92, LCP 2.9 s, TBT 180 ms,
+CLS 0.002, FCP 1.9 s (local gzip server, Chrome stable).
+- `node scripts/motion-metrics.mjs` at 390×844 with 4× CPU throttle: LCP 0.83 s,
+CLS 0.002, 56 fps of rAF frames while Lenis scrolls. No page errors.
+- JS: app 166 KB gzip, shader chunk 15 KB lazy (before this work: 153 KB gzip).
+- After shots: `docs/motion-review/after/` (same 42 frames as `before/`).
+
+Not run: real phones, Safari and Firefox, Lighthouse on the deployed edge, and a
+true DevTools performance-panel trace. The 4× CPU frame count comes from a rAF
+counter in Playwright, not a profiler.
+
 ## Working order
 1. Inspect + plan (this file, before shots)
 2. Tokens + assets (`ASSETS.md`)
@@ -70,3 +91,4 @@ Tokens in `src/lib/motion.ts`: `expo = 0.16,1,0.3,1`, `soft = 0.45,0,0.15,1`. Du
 4. Shader hero + fallback
 5. Header, route wipe, magnetic buttons
 6. Routes one at a time
+7. Playwright suite + after shots + measurements

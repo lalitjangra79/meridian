@@ -14,3 +14,7 @@ __pycache__/
 services/ml/.data/
 .pytest_cache/
 .vercel/
+
+# Playwright
+test-results/
+playwright-report/

@@ -8,7 +8,7 @@ act without a person.
 It is a working single-page app with a Cloudflare Worker behind it. Everything
 is seeded, deterministic and local — no accounts, no API keys.
 
-**Live demo:** https://meridian-a5lexs-preview.freebuff.site
+**Live demo:** https://meridian-a5lexs.freebuff.site
 
 ## The six views
 
@@ -45,6 +45,7 @@ npm install
 npm run dev        # http://localhost:5187 (Vite + the Worker in workerd)
 npm run build      # dist/client (assets) + dist/meridian/index.js (Worker)
 npm run test       # vitest: data, derived metrics, formatting and the API routes
+npm run test:e2e   # Playwright: routes, shader, reduced motion, filters, keyboard
 npm run typecheck
 ```
 
@@ -66,7 +67,8 @@ npm run typecheck
   (`#30231e`), one ultramarine and one ochre accent, Merriweather for display,
   Inter for text and Schoolbell for marginal notes. Light and dark themes are
   the same tokens with swapped values. Motion respects `prefers-reduced-motion`.
-- `public/img/` — the generated hero artwork and the paper grain behind it.
+- `public/img/` — the paper grain and the social card. `public/hero/` holds the
+  static lineage SVG that the hero falls back to when WebGL or motion is off.
 - `src/worker/index.ts` — Hono Worker: `GET /api/models[?stage=]`,
   `GET /api/models/:id`, `GET /api/agents`, `GET /api/decisions[?outcome=]`,
   `GET /api/datasets`, `GET /api/insights`, `GET /api/runs`, `GET /api/health`,
@@ -77,6 +79,28 @@ npm run typecheck
 - `src/worker/db.ts` + `migrations/0001_init.sql` — the Worker applies the schema
   and seeds the tables on the first request that reaches the API (cached per
   isolate, idempotent, reseeded when `SEED_VERSION` is bumped).
+
+## Motion
+
+One motion system, GSAP, plus Lenis for smooth scroll. `src/lib/motion.ts` holds
+the eases (`expo`, `soft`), durations and plugin registration; `MotionProvider`
+owns Lenis and the ScrollTrigger ticker. Only `transform`, `opacity` and
+`clip-path` animate. With `prefers-reduced-motion: reduce` there is no Lenis, no
+GSAP tween and no shader loop: every element starts in its final state and the
+hero is a static SVG.
+
+- Hero: one WebGL lineage field (`src/app/hero/LineageCanvas.tsx`, OGL, lazy
+  chunk) with pointer, scroll and reveal uniforms, token colours, pause when the
+  tab or canvas is hidden, and a static SVG fallback.
+- Route change: a paper wipe covers, the URL and focus are kept, then the page
+  title is focused.
+- Tables: GSAP Flip reorders rows on sort and filter.
+- Charts and the `/data` lineage draw once, when first in view.
+
+Measured on the production build (`node scripts/motion-metrics.mjs`, 390×844,
+4× CPU throttle): LCP 0.83 s, CLS 0.002, 56 fps while Lenis scrolls. Lighthouse
+mobile (simulated slow 4G): performance 92, LCP 2.9 s, TBT 180 ms, CLS 0.002.
+JavaScript: 166 KB gzip for the app plus a 15 KB lazy shader chunk.
 
 ## Architecture
 
