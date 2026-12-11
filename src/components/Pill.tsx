@@ -1,6 +1,7 @@
-import type { ComponentPropsWithoutRef, ReactNode } from 'react'
+import { useEffect, useRef, type ComponentPropsWithoutRef, type ReactNode } from 'react'
 
 import { cx } from '../lib/cx'
+import { gsap, prefersReducedMotion } from '../lib/motion'
 import { Spinner } from './Spinner'
 
 export type PillVariant = 'outline' | 'solid' | 'ghost' | 'danger'
@@ -41,8 +42,37 @@ type PillProps = ComponentPropsWithoutRef<'button'> & {
 
 /** Hairline button with tracked caps: "EXPORT CSV", "LIGHT". */
 export function Pill({ variant = 'outline', size = 'md', icon, loading, className, children, disabled, ...rest }: PillProps) {
+  const ref = useRef<HTMLButtonElement>(null)
+
+  // Magnetic pull on primary buttons, fine pointers only, 6 px at most.
+  useEffect(() => {
+    const el = ref.current
+    if (variant !== 'solid' || !el || prefersReducedMotion()) return
+    if (!window.matchMedia('(hover: hover) and (pointer: fine)').matches) return
+    const xTo = gsap.quickTo(el, 'x', { duration: 0.35, ease: 'power3.out' })
+    const yTo = gsap.quickTo(el, 'y', { duration: 0.35, ease: 'power3.out' })
+    const move = (e: PointerEvent) => {
+      const r = el.getBoundingClientRect()
+      const dx = e.clientX - (r.left + r.width / 2)
+      const dy = e.clientY - (r.top + r.height / 2)
+      xTo(gsap.utils.clamp(-6, 6, dx * 0.12))
+      yTo(gsap.utils.clamp(-6, 6, dy * 0.12))
+    }
+    const reset = () => {
+      xTo(0)
+      yTo(0)
+    }
+    el.addEventListener('pointermove', move)
+    el.addEventListener('pointerleave', reset)
+    return () => {
+      el.removeEventListener('pointermove', move)
+      el.removeEventListener('pointerleave', reset)
+      gsap.set(el, { clearProps: 'transform' })
+    }
+  }, [variant])
+
   return (
-    <button type="button" className={pillClass(variant, size, className)} disabled={disabled || loading} aria-busy={loading || undefined} {...rest}>
+    <button ref={ref} type="button" className={pillClass(variant, size, className)} disabled={disabled || loading} aria-busy={loading || undefined} {...rest}>
       {loading ? <Spinner /> : icon}
       <span className="-mr-[0.19em]">{children}</span>
     </button>

@@ -2,7 +2,10 @@ import { useCallback, useEffect, useRef, useState } from 'react'
 
 import { Footer } from './app/Footer'
 import { Header } from './app/Header'
+import { LoadReveal } from './app/LoadReveal'
 import { MobileNav } from './app/MobileNav'
+import { MotionProvider } from './app/MotionProvider'
+import { RouteWipe } from './app/RouteWipe'
 import { ShortcutsHelp } from './app/ShortcutsHelp'
 import { TopNav } from './app/TopNav'
 import { ToastProvider } from './components/Toast'
@@ -116,6 +119,12 @@ function Shell() {
 
       <Footer onOpenShortcuts={() => setHelpOpen(true)} />
 
+      <RouteWipe />
+      <LoadReveal />
+      <p aria-live="polite" className="sr-only">
+        {title}
+      </p>
+
       <ShortcutsHelp open={helpOpen} onClose={closeHelp} />
       <MobileNav open={menuOpen} onClose={closeMenu} path={path} />
     </div>
@@ -124,10 +133,12 @@ function Shell() {
 
 export function App() {
   return (
-    <ToastProvider>
-      <StoreProvider>
-        <Shell />
-      </StoreProvider>
-    </ToastProvider>
+    <MotionProvider>
+      <ToastProvider>
+        <StoreProvider>
+          <Shell />
+        </StoreProvider>
+      </ToastProvider>
+    </MotionProvider>
   )
 }

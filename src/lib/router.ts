@@ -1,5 +1,7 @@
 import { useEffect, useSyncExternalStore } from 'react'
 
+import { scrollToTop } from './motion'
+
 /*
   A tiny History API router: `usePath()` re-renders on navigation,
   `navigate()` pushes a path. The Worker serves index.html for every
@@ -53,6 +55,6 @@ export function useRouteEffects(path: string, title: string) {
     document.title = title
   }, [title])
   useEffect(() => {
-    window.scrollTo({ top: 0 })
+    scrollToTop()
   }, [path])
 }

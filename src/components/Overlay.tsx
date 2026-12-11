@@ -77,6 +77,7 @@ export function Overlay({ open, onClose, label, children, kind, className }: Ove
           />
           <motion.div
             ref={panelRef}
+            data-lenis-prevent
             role="dialog"
             aria-modal="true"
             aria-label={label}
