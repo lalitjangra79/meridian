@@ -1,5 +1,6 @@
 import { Activity, Moon, Sun } from 'lucide-react'
 
+import { LineageHero } from './LineageHero'
 import { Link } from '../components/Link'
 import { Pill } from '../components/Pill'
 import { Tag } from '../components/Tag'
@@ -19,7 +20,7 @@ type HeaderProps = {
  */
 export function Header({ models, agents, theme, onToggleTheme }: HeaderProps) {
   return (
-    <header className="animate-rise">
+    <header>
       <div className="flex flex-wrap items-center justify-between gap-x-6 gap-y-3 border-b border-line pb-3">
         <Tag tone="ok" pulse>
           Platform live
@@ -30,7 +31,7 @@ export function Header({ models, agents, theme, onToggleTheme }: HeaderProps) {
       <div className="grid gap-10 pt-9 pb-12 sm:pt-12 sm:pb-16 lg:grid-cols-[minmax(0,1.15fr)_minmax(0,0.85fr)] lg:items-end lg:gap-16">
         <div>
           <p className="hand text-[15px] leading-none text-muted">The control plane, in one place.</p>
-          <h1 className="display mt-6 text-[clamp(52px,8.4vw,116px)]">
+          <h1 data-masthead className="display mt-6 text-[clamp(52px,8.4vw,116px)]">
             <Link to="/" className="inline-flex items-baseline gap-4">
               <Activity className="size-[0.34em] -translate-y-[0.42em]" strokeWidth={1.5} aria-hidden="true" />
               {copy.title}
@@ -59,15 +60,13 @@ export function Header({ models, agents, theme, onToggleTheme }: HeaderProps) {
           </dl>
         </div>
 
-        <figure className="m-0">
-          <img
-            src="/img/hero.jpg"
-            alt="Abstract composition of the Meridian estate: geometric blocks, a grid fragment and a single blue accent."
-            width={1184}
-            height={880}
-            className="media-in aspect-[4/3] w-full border border-line object-cover"
-          />
-          <figcaption className="hand mt-2 animate-fade text-[13px] text-muted [animation-delay:300ms]">Fig. 01 — twelve models, eight agents, one ledger.</figcaption>
+                <figure className="m-0">
+          <div className="relative aspect-[4/3] w-full overflow-hidden border border-line bg-paper">
+            <LineageHero theme={theme} />
+          </div>
+          <figcaption className="hand mt-2 text-[13px] text-muted">
+            Fig. 01 — every decision has a trail. Move the pointer to inspect one.
+          </figcaption>
         </figure>
       </div>
     </header>

@@ -16,7 +16,7 @@ export function isActive(path: string, current: string) {
 export function TopNav({ path, onOpenMenu, onOpenShortcuts }: { path: string; onOpenMenu: () => void; onOpenShortcuts: () => void }) {
   const { range, setRange } = useStore()
   return (
-    <div className="flex animate-fade items-center justify-between gap-4 border-b border-line pb-3">
+    <div data-running-head className="flex items-center justify-between gap-4 border-b border-line pb-3">
       <nav aria-label="Pages" className="min-w-0">
         <ul className="scroll-thin hidden items-center gap-6 overflow-x-auto md:flex lg:gap-8">
           {NAV.map((item) => {
